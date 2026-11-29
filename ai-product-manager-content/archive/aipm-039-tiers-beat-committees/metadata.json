@@ -1,0 +1,204 @@
+{
+  "contentId": "aipm-039-tiers-beat-committees",
+  "version": 1,
+  "generatedAt": "2026-11-29T07:52:10.131Z",
+  "pillar": "D: Enterprise AI",
+  "format": "myth-vs-reality",
+  "objective": "shares",
+  "targetAudience": "Enterprise PMs and AI programme leads",
+  "topic": "Myth: AI governance slows teams down",
+  "coreInsight": "Risk tiers decided upfront let low-risk AI ideas ship with light checks and save full review for high-risk ones, which is faster than debating every case.",
+  "hookVariants": [
+    {
+      "text": "Myth: AI rules slow teams down.",
+      "angle": "Myth framing",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 22
+    },
+    {
+      "text": "Every AI idea shouldn’t need a committee.",
+      "angle": "Opinion",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 20
+    },
+    {
+      "text": "Governance can make you faster.",
+      "angle": "Counterintuitive",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Myth: AI rules slow teams down.",
+  "selectionRationale": "Highest total (22/25): a belief many teams hold, reversed with a concrete tier structure.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Myth: AI rules slow teams down. / Debating every case does.",
+      "voiceover": "Myth: AI rules slow teams down."
+    },
+    {
+      "scene": "myth",
+      "onScreen": "THE MYTH / Rules slow teams down. / MYTH Every idea goes to committee · MYTH Same debate, every use case · MYTH Approval takes weeks",
+      "voiceover": "The myth: every idea goes to committee, the same debate happens for every use case, and approval takes weeks."
+    },
+    {
+      "scene": "tiers",
+      "onScreen": "THE REALITY: RISK TIERS / Tier it once. Move faster. / New use case → Low risk → Medium risk → High risk / Low-risk ideas skip the committee. Only high risk waits.",
+      "voiceover": "The reality: a short intake sorts each use case into a tier decided once. Low risk goes ahead with logging. Medium gets a checklist. Only high risk gets full review."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Clear rules are faster than no rules. / Send this to your AI governance lead",
+      "voiceover": "Clear rules are faster than no rules. Send this to your AI governance lead."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "myth",
+      "type": "cards",
+      "startFrame": 90,
+      "endFrame": 205,
+      "startSec": 3,
+      "endSec": 6.83
+    },
+    {
+      "id": "tiers",
+      "type": "diagram",
+      "startFrame": 205,
+      "endFrame": 435,
+      "startSec": 6.83,
+      "endSec": 14.5
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 435,
+      "endFrame": 585,
+      "startSec": 14.5,
+      "endSec": 19.5
+    }
+  ],
+  "caption": "Governance isn’t the slow part. Debating every AI use case from scratch is.\n\nDecide risk tiers once:\n→ Low risk: go ahead, with logging\n→ Medium risk: a short checklist\n→ High risk: full review\n\nA short intake form sorts each new idea into a tier. Low-risk ideas stop waiting behind high-risk ones, and the review team spends its time where the risk is.\n\nSend this to your AI governance lead.\n\n#AIGovernance #EnterpriseAI #ResponsibleAI #AIProductManagement",
+  "hashtags": [
+    "#AIGovernance",
+    "#EnterpriseAI",
+    "#ResponsibleAI",
+    "#AIProductManagement"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to your AI governance lead"
+  },
+  "coverHeadline": "Tiers beat committees",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Clear, upfront AI risk tiers speed up low-risk use cases by removing case-by-case debate.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 19.5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-039-tiers-beat-committees-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-039-tiers-beat-committees.mp4",
+    "cover": "output/covers/aipm-039-tiers-beat-committees.png",
+    "caption": "output/captions/aipm-039-tiers-beat-committees.txt",
+    "storyboard": "output/storyboards/aipm-039-tiers-beat-committees.md",
+    "subtitles": "output/storyboards/aipm-039-tiers-beat-committees.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-11-29T07:52:15.801Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-039-tiers-beat-committees/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Myth: AI rules slow teams down",
+      "2/ What slow governance looks like",
+      "3/ Risk tiers decided once",
+      "4/ What each tier needs",
+      "5/ Share CTA"
+    ],
+    "followUpReel": "Format 10 (Decision checklist): five questions that sort an AI use case into a risk tier.",
+    "linkedin": "Post: a three-tier example with the intake questions, framed as a template to adapt."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
