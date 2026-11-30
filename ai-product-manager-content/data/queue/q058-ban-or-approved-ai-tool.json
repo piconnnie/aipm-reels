@@ -1,0 +1,303 @@
+{
+  "brief": {
+    "topic": "Ban public AI tools or offer an approved one?",
+    "audience": "Enterprise PMs, IT and security leads",
+    "pillar": "D: Enterprise AI",
+    "objective": "shares",
+    "format": "a-vs-b",
+    "technicalDepth": "beginner",
+    "constraints": [],
+    "backlogId": "t060",
+    "targetDurationSec": 22,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Banning public AI tools tends to push use onto personal devices where nobody can see it; an approved tool with a few plain data rules makes use visible and safer, with blocks kept for the data that truly needs them.",
+  "hooks": [
+    {
+      "text": "Your AI ban didn’t stop the usage.",
+      "angle": "Uncomfortable truth",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Most enterprise teams recognise it; the reel offers the alternative."
+    },
+    {
+      "text": "Banned AI tools still get used. Just not where you can see.",
+      "angle": "Observation",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Too long for frame 0."
+    },
+    {
+      "text": "Give people a safe AI path.",
+      "angle": "Instruction",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Clear but gives no tension."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): names the gap between policy and behaviour, and the reel shows when to block and when to approve.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Your AI ban didn’t stop the usage. / It moved it out of sight.",
+      "voiceover": "Your AI ban didn’t stop the usage. It moved it out of sight.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "ENTERPRISE AI",
+      "lines": [
+        {
+          "text": "Your AI ban"
+        },
+        {
+          "text": "didn’t stop"
+        },
+        {
+          "text": "the usage.",
+          "highlight": true
+        }
+      ],
+      "sub": "It moved it out of sight.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "visible",
+      "type": "comparison",
+      "durationInFrames": 165,
+      "purpose": "Show visible use under each policy (illustrative).",
+      "onScreen": "AI USE YOU CAN SEE [ILLUSTRATIVE] / BAN PUBLIC TOOLS 1 in 5 / APPROVED TOOL + RULES 4 in 5 / You can’t govern what you can’t see.",
+      "voiceover": "Illustrative: with a ban, you might see one in five uses of AI at work. With an approved tool and clear rules, four in five. You can’t govern what you can’t see.",
+      "storyboard": {
+        "visual": "ILLUSTRATIVE badge; warning bar vs success bar; conclusion.",
+        "animation": "Left at 4, right at 30 with count-up; conclusion at 84."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "AI USE YOU CAN SEE",
+      "illustrativeLabel": "ILLUSTRATIVE",
+      "left": {
+        "label": "BAN PUBLIC TOOLS",
+        "value": "1 in 5",
+        "ratio": 0.2,
+        "tone": "warning",
+        "caption": "AI use the company can see"
+      },
+      "right": {
+        "label": "APPROVED TOOL + RULES",
+        "value": "4 in 5",
+        "ratio": 0.8,
+        "tone": "success",
+        "caption": "AI use the company can see"
+      },
+      "rightAt": 30,
+      "conclusion": [
+        {
+          "text": "You can’t govern"
+        },
+        {
+          "text": "what you can’t see.",
+          "highlight": true
+        }
+      ],
+      "conclusionAt": 84,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 10,
+          "kind": "tick"
+        },
+        {
+          "at": 36,
+          "kind": "chime"
+        },
+        {
+          "at": 86,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "type": "checklist",
+      "durationInFrames": 260,
+      "purpose": "When to block, when to approve.",
+      "onScreen": "HOW TO CHOOSE / Block narrowly. Approve broadly. / Block: data with no approved path yet · Approve: a tool whose contract covers your data · Publish 3 rules: which data, which tasks, who to ask · Make the approved path easier than the workaround / A ban with no alternative is a workaround waiting to happen.",
+      "voiceover": "Block narrowly: data with no approved path yet. Approve a tool whose contract covers your data. Publish three rules: which data, which tasks, and who to ask. And make the approved path easier than the workaround. A ban with no alternative is a workaround waiting to happen.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 206."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "HOW TO CHOOSE",
+      "headline": [
+        {
+          "text": "Block narrowly."
+        },
+        {
+          "text": "Approve broadly.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Block: data with no approved path yet",
+        "Approve: a tool whose contract covers your data",
+        "Publish 3 rules: which data, which tasks, who to ask",
+        "Make the approved path easier than the workaround"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "A ban with no alternative is a workaround waiting to happen.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 208,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Approve a safe path, don’t just ban. / Send this to your security lead",
+      "voiceover": "Approve a safe path, don’t just ban. Send this to your security lead.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Approve a"
+        },
+        {
+          "text": "safe path,"
+        },
+        {
+          "text": "don’t just ban.",
+          "highlight": true
+        }
+      ],
+      "cta": "Send this to your security lead",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "SHADOW AI",
+    "headline": [
+      {
+        "text": "Bans don’t"
+      },
+      {
+        "text": "stop AI use",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Blocking public AI tools on work laptops rarely stops people using them. It moves the use to phones and personal accounts, where nobody can see what data goes in.",
+    "body": [
+      "A safer default:\n→ Block only the data that has no approved path yet\n→ Approve a tool whose contract covers your data\n→ Publish three plain rules: which data, which tasks, who to ask\n→ Make the approved path easier than the workaround",
+      "Illustrative numbers in the video show the idea, not a study: visible use rises when people have a sanctioned option."
+    ],
+    "hashtags": [
+      "#EnterpriseAI",
+      "#AIGovernance",
+      "#ShadowAI",
+      "#AIPolicy",
+      "#AIProductManagement"
+    ],
+    "cta": "Send this to your security lead."
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to your security lead"
+  },
+  "claims": [
+    {
+      "text": "Outright bans on public AI tools tend to push usage out of sight; an approved tool with clear data rules gives better visibility and safer defaults.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "1 in 5 vs 4 in 5 visible AI use under a ban vs an approved tool.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Your AI ban didn’t stop the usage",
+      "2/ Visible use: ban vs approved (illustrative)",
+      "3/ When to block",
+      "4/ When to approve",
+      "5/ Three rules to publish",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 10 (Decision checklist): five questions before approving an AI tool for company data.",
+    "linkedin": "Post: a three-rule AI acceptable-use note that fits on one screen, as a template."
+  }
+}

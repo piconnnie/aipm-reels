@@ -1,0 +1,344 @@
+{
+  "brief": {
+    "topic": "Myth: the central AI team should own every AI feature",
+    "audience": "Enterprise PMs and AI programme leads",
+    "pillar": "D: Enterprise AI",
+    "objective": "shares",
+    "format": "myth-vs-reality",
+    "technicalDepth": "beginner",
+    "constraints": [],
+    "backlogId": "t057",
+    "targetDurationSec": 25,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "A central AI team can run the shared rails, but the team that owns the business outcome has to define a good answer, own the eval set and read the failures; name one owner per feature.",
+  "hooks": [
+    {
+      "text": "The AI team can’t own every answer.",
+      "angle": "Hard truth",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Names the ownership gap; the reel shows who should own what."
+    },
+    {
+      "text": "Who owns your AI feature’s answers?",
+      "angle": "Pointed question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Good question but slower to read on frame 0."
+    },
+    {
+      "text": "Centralise the rails, not the answers.",
+      "angle": "Rule",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Gives the conclusion away before the myth lands."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): states the myth’s flaw plainly, and the flips show the real split.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "The AI team can’t own every answer. / Myth vs reality: AI ownership.",
+      "voiceover": "The AI team can’t own every answer.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "ENTERPRISE AI",
+      "lines": [
+        {
+          "text": "The AI team"
+        },
+        {
+          "text": "can’t own",
+          "highlight": true
+        },
+        {
+          "text": "every answer."
+        }
+      ],
+      "sub": "Myth vs reality: AI ownership.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "myth",
+      "type": "cards",
+      "durationInFrames": 254,
+      "purpose": "Show the myth as practised, then flip each card to the reality.",
+      "onScreen": "THE MYTH, IN PRACTICE / One team owns every AI feature. / MYTH AI team writes the prompts → REALITY Domain team defines “good” · MYTH AI team picks the metric → REALITY Business owns the outcome · MYTH AI team triages bad answers → REALITY Feature owner reads failures · MYTH AI team runs every model → REALITY Platform runs shared rails",
+      "voiceover": "The myth: the AI team writes the prompts, picks the metric, triages bad answers and runs every model. The reality: the domain team defines good, the business owns the outcome, the feature owner reads the failures, and the platform runs the shared rails.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards that flip to the reality.",
+        "animation": "Cards pop every 14 frames from 10; flips every 32 frames from 76."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE MYTH, IN PRACTICE",
+      "headline": [
+        {
+          "text": "One team owns"
+        },
+        {
+          "text": "every AI feature.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 14,
+      "cards": [
+        {
+          "text": "AI team writes the prompts",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Domain team defines “good”",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "AI team picks the metric",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Business owns the outcome",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "AI team triages bad answers",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Feature owner reads failures",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "AI team runs every model",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Platform runs shared rails",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 30,
+          "kind": "tick"
+        },
+        {
+          "at": 44,
+          "kind": "tick"
+        },
+        {
+          "at": 58,
+          "kind": "tick"
+        },
+        {
+          "at": 83,
+          "kind": "low"
+        },
+        {
+          "at": 115,
+          "kind": "low"
+        },
+        {
+          "at": 147,
+          "kind": "low"
+        },
+        {
+          "at": 179,
+          "kind": "low"
+        }
+      ],
+      "swapStart": 76,
+      "swapStagger": 32
+    },
+    {
+      "id": "split",
+      "type": "checklist",
+      "durationInFrames": 250,
+      "purpose": "The ownership split, concretely.",
+      "onScreen": "THE REALITY: SPLIT IT / One named owner per feature. / Feature owner: outcome, eval set, launch call · Domain expert: what a good answer looks like · Platform team: models, logging, guardrails · Put the owner’s name on the feature page / If everyone owns the AI, nobody owns the answer.",
+      "voiceover": "Split it. The feature owner owns the outcome, the eval set and the launch call. A domain expert defines a good answer. The platform team runs models, logging and guardrails. Put the owner’s name on the feature page. If everyone owns the AI, nobody owns the answer.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 206."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE REALITY: SPLIT IT",
+      "headline": [
+        {
+          "text": "One named owner"
+        },
+        {
+          "text": "per feature.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Feature owner: outcome, eval set, launch call",
+        "Domain expert: what a good answer looks like",
+        "Platform team: models, logging, guardrails",
+        "Put the owner’s name on the feature page"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "If everyone owns the AI, nobody owns the answer.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 208,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Central rails, local owners. / Send this to your AI programme lead",
+      "voiceover": "Central rails, local owners. Send this to your AI programme lead.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Central rails,"
+        },
+        {
+          "text": "local owners.",
+          "highlight": true
+        }
+      ],
+      "cta": "Send this to your AI programme lead",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI OWNERSHIP",
+    "headline": [
+      {
+        "text": "Who owns"
+      },
+      {
+        "text": "the answer?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A central AI team can’t tell whether a claims answer or a contract summary is right. The team that owns the work can.",
+    "body": [
+      "Split the ownership:\n→ Feature owner: the outcome, the eval set, the launch call\n→ Domain expert: what a good answer looks like\n→ Platform team: models, logging, guardrails, cost",
+      "Then write one owner’s name on every AI feature. When an answer is wrong, everyone should know who reads it and decides what changes."
+    ],
+    "hashtags": [
+      "#EnterpriseAI",
+      "#AIGovernance",
+      "#AIProductManagement",
+      "#AIStrategy"
+    ],
+    "cta": "Send this to your AI programme lead."
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to your AI programme lead"
+  },
+  "claims": [
+    {
+      "text": "AI features work better when the business team owns the outcome and eval set and a central platform team owns shared infrastructure, with one named owner per feature.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ The AI team can’t own every answer",
+      "2/ The myth: one team owns it all",
+      "3/ The reality, card by card",
+      "4/ The ownership split",
+      "5/ One name per feature",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 10 (Decision checklist): five questions to settle before a business team takes over an AI feature.",
+    "linkedin": "Post: a one-table ownership split (feature owner, domain expert, platform) to copy into an AI programme charter."
+  }
+}

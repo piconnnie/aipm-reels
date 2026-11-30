@@ -1,0 +1,320 @@
+{
+  "brief": {
+    "topic": "Price an AI feature for its heaviest users, not the average",
+    "audience": "PMs pricing or packaging AI features",
+    "pillar": "A: AI Product Management",
+    "objective": "saves",
+    "format": "framework",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t058",
+    "targetDurationSec": 23,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "AI features cost money per use, and a small share of heavy users can cost many times the average, so estimate cost per user at the median and at the top 5% and set limits or tiers before launch.",
+  "hooks": [
+    {
+      "text": "Your heaviest users set your AI bill.",
+      "angle": "Hard truth",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Specific and points at who to plan for."
+    },
+    {
+      "text": "Average cost per user is the wrong number.",
+      "angle": "Contrarian",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Strong but more abstract on frame 0."
+    },
+    {
+      "text": "Flat price, per-use cost.",
+      "angle": "Tension",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Short but needs a second to parse."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): a concrete risk every AI PM pricing a feature should check, and the reel gives the steps.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Your heaviest users set your AI bill. / Price for them, not the average.",
+      "voiceover": "Your heaviest users set your AI bill.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI PRODUCT MANAGEMENT",
+      "lines": [
+        {
+          "text": "Your heaviest"
+        },
+        {
+          "text": "users set"
+        },
+        {
+          "text": "your AI bill.",
+          "highlight": true
+        }
+      ],
+      "sub": "Price for them, not the average.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "type": "checklist",
+      "durationInFrames": 300,
+      "purpose": "The pricing steps.",
+      "onScreen": "BEFORE YOU PRICE IT / Cost the heavy tail. / Cost one typical task: tokens, tools, retries · Estimate tasks per user: median and top 5% · Multiply: cost per median and heavy user · Set a limit or tier before heavy users find it · Track cost per user every week after launch / The average hides the users who cost the most.",
+      "voiceover": "Cost one typical task, including tools and retries. Estimate tasks per user at the median and the top five percent. Multiply to get cost per user for both. Set a limit or tier before heavy users find it. Then track cost per user every week. The average hides the users who cost the most.",
+      "storyboard": {
+        "visual": "5 numbered items; cyan rule box.",
+        "animation": "Items every 40 frames from 24; rule at 238."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "BEFORE YOU PRICE IT",
+      "headline": [
+        {
+          "text": "Cost the"
+        },
+        {
+          "text": "heavy tail.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Cost one typical task: tokens, tools, retries",
+        "Estimate tasks per user: median and top 5%",
+        "Multiply: cost per median and heavy user",
+        "Set a limit or tier before heavy users find it",
+        "Track cost per user every week after launch"
+      ],
+      "itemStart": 24,
+      "itemStagger": 40,
+      "rule": "The average hides the users who cost the most.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 67,
+          "kind": "tick"
+        },
+        {
+          "at": 107,
+          "kind": "tick"
+        },
+        {
+          "at": 147,
+          "kind": "tick"
+        },
+        {
+          "at": 187,
+          "kind": "tick"
+        },
+        {
+          "at": 240,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "type": "cards",
+      "durationInFrames": 160,
+      "purpose": "Worked example (illustrative).",
+      "onScreen": "EXAMPLE · ILLUSTRATIVE / Same price, different cost. / COST PER TASK One AI draft costs $0.02 · MEDIAN USER 40 drafts a month → $0.80 · TOP 5% USER 2,000 a month → $40 · DECISION $10 plan? Add a cap or a tier",
+      "voiceover": "Illustrative example. One AI draft costs two cents. A median user makes forty a month: eighty cents. A heavy user makes two thousand: forty dollars. On a ten-dollar plan, add a cap or a tier.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards.",
+        "animation": "Cards pop every 22 frames from 10."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "EXAMPLE · ILLUSTRATIVE",
+      "headline": [
+        {
+          "text": "Same price,"
+        },
+        {
+          "text": "different cost.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 22,
+      "cards": [
+        {
+          "text": "One AI draft costs $0.02",
+          "status": "unknown",
+          "tag": "COST PER TASK"
+        },
+        {
+          "text": "40 drafts a month → $0.80",
+          "status": "unknown",
+          "tag": "MEDIAN USER"
+        },
+        {
+          "text": "2,000 a month → $40",
+          "status": "warn",
+          "tag": "TOP 5% USER"
+        },
+        {
+          "text": "$10 plan? Add a cap or a tier",
+          "status": "pass",
+          "tag": "DECISION"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 38,
+          "kind": "tick"
+        },
+        {
+          "at": 60,
+          "kind": "tick"
+        },
+        {
+          "at": 82,
+          "kind": "tick"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Price for your heaviest users. / Save this for your next pricing review",
+      "voiceover": "Price for your heaviest users. Save this for your next pricing review.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Price for"
+        },
+        {
+          "text": "your heaviest"
+        },
+        {
+          "text": "users.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next pricing review",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI PRICING",
+    "headline": [
+      {
+        "text": "Price for"
+      },
+      {
+        "text": "heavy users",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A normal feature costs almost nothing per extra use. An AI feature pays for every request, and your heaviest users make most of them.",
+    "body": [
+      "Before you set the price:\n→ Cost one typical task, including tool calls and retries\n→ Estimate tasks per user at the median and the top 5%\n→ Work out cost per user for both\n→ Set a fair-use limit or a higher tier before launch\n→ Track cost per user weekly",
+      "Illustrative example: at $0.02 a draft, a median user (40 a month) costs $0.80. A heavy user (2,000 a month) costs $40, on a $10 plan."
+    ],
+    "hashtags": [
+      "#AIProductManagement",
+      "#Pricing",
+      "#ProductManagement",
+      "#GenAI",
+      "#UnitEconomics"
+    ],
+    "cta": "Save this for your next pricing review."
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next pricing review"
+  },
+  "claims": [
+    {
+      "text": "AI feature pricing should be checked against heavy-user cost, not only average cost, with limits or tiers set before launch.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "$0.02 per draft; median 40 drafts/month ($0.80); top 5% 2,000 drafts/month ($40); $10 plan.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Your heaviest users set your AI bill",
+      "2/ Cost one task",
+      "3/ Median vs top 5% usage",
+      "4/ Worked example (illustrative)",
+      "5/ Limits and tiers",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 6 (A vs B): usage caps vs a higher tier: which protects margin without punishing your best users.",
+    "linkedin": "Post: a five-line cost-per-user worksheet for AI features, with the illustrative numbers as a template."
+  }
+}

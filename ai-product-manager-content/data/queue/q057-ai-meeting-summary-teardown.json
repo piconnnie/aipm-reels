@@ -1,0 +1,395 @@
+{
+  "brief": {
+    "topic": "Teardown: an AI meeting summary before you send it",
+    "audience": "PMs and team leads who use AI note-takers",
+    "pillar": "F: AI Tools and Experiments",
+    "objective": "saves",
+    "format": "teardown",
+    "technicalDepth": "beginner",
+    "constraints": [],
+    "backlogId": "t059",
+    "targetDurationSec": 29,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "AI meeting summaries read fluently but can assign the wrong owner, turn discussion into decisions and drop objections, so check four things before sending: owners and dates, decisions, objections, and names and numbers.",
+  "hooks": [
+    {
+      "text": "AI meeting notes are a draft, not a record.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear rule; the teardown shows why."
+    },
+    {
+      "text": "Your AI notes gave the task to the wrong person.",
+      "angle": "Story",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Vivid but too long for frame 0."
+    },
+    {
+      "text": "Read the summary before you hit send.",
+      "angle": "Instruction",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear but flat."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): a habit change anyone using an AI note-taker can apply at their next meeting.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "AI meeting notes are a draft, not a record. / Teardown: one AI summary.",
+      "voiceover": "AI meeting notes are a draft, not a record. Let’s tear one down.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI TOOLS TEARDOWN",
+      "lines": [
+        {
+          "text": "AI meeting"
+        },
+        {
+          "text": "notes are"
+        },
+        {
+          "text": "a draft,"
+        },
+        {
+          "text": "not a record.",
+          "highlight": true
+        }
+      ],
+      "sub": "Teardown: one AI summary.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "as-sent",
+      "type": "cards",
+      "durationInFrames": 170,
+      "purpose": "Show typical errors in an AI summary (illustrative).",
+      "onScreen": "SUMMARY · ILLUSTRATIVE / Reads clean. Says the wrong thing. / WRONG OWNER “Priya will ship the fix” · NOT DECIDED “Team agreed on the Q3 date” · DROPPED Legal’s objection is gone · NO DEADLINE Action item with no date",
+      "voiceover": "An illustrative summary. Priya will ship the fix: wrong owner. The team agreed on the Q3 date: it was only discussed. Legal’s objection is gone. And the action item has no date.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards.",
+        "animation": "Cards pop every 20 frames from 10."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SUMMARY · ILLUSTRATIVE",
+      "headline": [
+        {
+          "text": "Reads clean."
+        },
+        {
+          "text": "Says the wrong thing.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 20,
+      "cards": [
+        {
+          "text": "“Priya will ship the fix”",
+          "status": "warn",
+          "tag": "WRONG OWNER"
+        },
+        {
+          "text": "“Team agreed on the Q3 date”",
+          "status": "warn",
+          "tag": "NOT DECIDED"
+        },
+        {
+          "text": "Legal’s objection is gone",
+          "status": "warn",
+          "tag": "DROPPED"
+        },
+        {
+          "text": "Action item with no date",
+          "status": "warn",
+          "tag": "NO DEADLINE"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "low"
+        },
+        {
+          "at": 36,
+          "kind": "low"
+        },
+        {
+          "at": 56,
+          "kind": "low"
+        },
+        {
+          "at": 76,
+          "kind": "low"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "type": "diagram",
+      "durationInFrames": 230,
+      "purpose": "Show where the errors come from.",
+      "onScreen": "WHY IT HAPPENS / Where errors creep in. / Transcript → Model summarises → Tone smoothed → Sent to everyone / Once it’s sent, the summary is what people remember.",
+      "voiceover": "Names get misheard in the transcript. The model fills gaps. Disagreement gets smoothed over. Then it’s sent to everyone, and the summary is what people remember.",
+      "storyboard": {
+        "visual": "Vertical pipeline of 4 nodes with flow pulse; amber callout on node 4.",
+        "animation": "Nodes every 18 frames from 20; callout at 140."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHY IT HAPPENS",
+      "headline": [
+        {
+          "text": "Where errors"
+        },
+        {
+          "text": "creep in.",
+          "highlight": true
+        }
+      ],
+      "nodes": [
+        {
+          "label": "Transcript",
+          "detail": "names misheard"
+        },
+        {
+          "label": "Model summarises",
+          "detail": "fills gaps",
+          "tone": "warning"
+        },
+        {
+          "label": "Tone smoothed",
+          "detail": "dissent lost",
+          "tone": "warning"
+        },
+        {
+          "label": "Sent to everyone",
+          "detail": "becomes record",
+          "tone": "warning"
+        }
+      ],
+      "nodeStart": 20,
+      "nodeStagger": 18,
+      "callout": {
+        "nodeIndex": 3,
+        "text": "Once it’s sent, the summary is what people remember.",
+        "at": 140
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 23,
+          "kind": "tick"
+        },
+        {
+          "at": 41,
+          "kind": "tick"
+        },
+        {
+          "at": 59,
+          "kind": "tick"
+        },
+        {
+          "at": 77,
+          "kind": "tick"
+        },
+        {
+          "at": 142,
+          "kind": "low"
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "type": "checklist",
+      "durationInFrames": 236,
+      "purpose": "What to check before sending.",
+      "onScreen": "CHECK BEFORE YOU SEND / Four checks, then send. / Every action has the right owner and a date · Decisions marked apart from discussion · Objections and open questions still there · Names and numbers match what was said / It’s a draft until someone who was there signs it off.",
+      "voiceover": "Check that every action has the right owner and a date, decisions are marked apart from discussion, objections and open questions are still there, and names and numbers match. It’s a draft until someone who was there signs it off.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 40 frames from 24; rule at 198."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CHECK BEFORE YOU SEND",
+      "headline": [
+        {
+          "text": "Four checks,"
+        },
+        {
+          "text": "then send.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Every action has the right owner and a date",
+        "Decisions marked apart from discussion",
+        "Objections and open questions still there",
+        "Names and numbers match what was said"
+      ],
+      "itemStart": 24,
+      "itemStagger": 40,
+      "rule": "It’s a draft until someone who was there signs it off.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 67,
+          "kind": "tick"
+        },
+        {
+          "at": 107,
+          "kind": "tick"
+        },
+        {
+          "at": 147,
+          "kind": "tick"
+        },
+        {
+          "at": 200,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Read it before you send it. / Save this for your next meeting",
+      "voiceover": "Read it before you send it. Save this for your next meeting.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Read it"
+        },
+        {
+          "text": "before you",
+          "highlight": true
+        },
+        {
+          "text": "send it.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next meeting",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI NOTES TEARDOWN",
+    "headline": [
+      {
+        "text": "Check the"
+      },
+      {
+        "text": "AI summary",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "AI meeting summaries read well. That’s the problem: a fluent summary with the wrong owner gets believed.",
+    "body": [
+      "Illustrative example of what slips through:\n→ A task given to the wrong person\n→ A discussion written up as a decision\n→ An objection that quietly disappears\n→ An action item with no date",
+      "Four checks before you send:\n→ Owners and dates on every action\n→ Decisions marked apart from discussion\n→ Objections and open questions kept\n→ Names and numbers match what was said"
+    ],
+    "hashtags": [
+      "#AITools",
+      "#ProductManagement",
+      "#AIProductivity",
+      "#MeetingNotes",
+      "#AIPM"
+    ],
+    "cta": "Save this for your next meeting."
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next meeting"
+  },
+  "claims": [
+    {
+      "text": "AI meeting summaries can misattribute owners, present discussion as decisions and omit objections, so a participant should review them before they are sent.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "The example summary (Priya, Q3 date, legal objection) is invented for illustration.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ AI meeting notes are a draft, not a record",
+      "2/ Four errors that slip through",
+      "3/ Where they creep in",
+      "4/ Four checks before you send",
+      "5/ Save CTA"
+    ],
+    "followUpReel": "Format 7 (Build with me): a prompt that makes your AI note-taker list decisions, owners and open objections separately.",
+    "linkedin": "Post: the four-check list as a copyable template for teams adopting AI note-takers."
+  }
+}
