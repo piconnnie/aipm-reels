@@ -1,0 +1,12 @@
+Governance isn’t the slow part. Debating every AI use case from scratch is.
+
+Decide risk tiers once:
+→ Low risk: go ahead, with logging
+→ Medium risk: a short checklist
+→ High risk: full review
+
+A short intake form sorts each new idea into a tier. Low-risk ideas stop waiting behind high-risk ones, and the review team spends its time where the risk is.
+
+Send this to your AI governance lead.
+
+#AIGovernance #EnterpriseAI #ResponsibleAI #AIProductManagement
