@@ -1,0 +1,206 @@
+{
+  "contentId": "aipm-040-write-the-agents-job-description",
+  "version": 1,
+  "generatedAt": "2026-12-09T11:53:13.377Z",
+  "pillar": "C: Agentic AI",
+  "format": "decision-checklist",
+  "objective": "saves",
+  "targetAudience": "PMs scoping their first agent",
+  "topic": "Four questions before you build an AI agent",
+  "coreInsight": "Before building an agent, write its job description: the steps it owns, the tools it can touch, the actions that need human sign-off, and how its work is scored.",
+  "hookVariants": [
+    {
+      "text": "Could you write this agent’s job description?",
+      "angle": "Reframe as hiring",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "Four questions before you build an agent.",
+      "angle": "Plain list",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    },
+    {
+      "text": "Your agent idea is too vague to build.",
+      "angle": "Call-out",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Could you write this agent’s job description?",
+  "selectionRationale": "Highest total (22/25): the hiring frame makes four dry questions memorable, and the reel shows a vague job made specific.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Could you write this agent’s job description? / If not, don’t build it yet.",
+      "voiceover": "Could you write this agent's job description? If not, don't build it yet."
+    },
+    {
+      "scene": "job-description",
+      "onScreen": "THE JOB DESCRIPTION / Four lines before any code. / Tasks: which steps does it own? · Tools: what can it read or change? · Sign-off: which actions need a human? · Review: how will you score its work? / Can’t fill a line? Narrow the job or build a workflow.",
+      "voiceover": "Four lines before any code. Tasks: which steps does it own? Tools: what can it read or change? Sign-off: which actions need a human? Review: how will you score its work? Can't fill a line? Narrow the job, or build a workflow."
+    },
+    {
+      "scene": "vague-to-specific",
+      "onScreen": "VAGUE VS HIREABLE / Vague job, vague agent. / TASKS Drafts refund replies to check · TOOLS Reads orders; can’t refund · REVIEW Scored weekly on past tickets",
+      "voiceover": "Vague job, vague agent. Handles support becomes: drafts refund replies for a human to check. Uses our systems becomes: reads orders, can't refund. Gets it right becomes: scored weekly on past tickets."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Can’t describe the job? Don’t hire the agent. / Save this for your next agent idea",
+      "voiceover": "If you can't describe the job, don't hire the agent. Save this for your next agent idea."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "job-description",
+      "type": "checklist",
+      "startFrame": 90,
+      "endFrame": 350,
+      "startSec": 3,
+      "endSec": 11.67
+    },
+    {
+      "id": "vague-to-specific",
+      "type": "cards",
+      "startFrame": 350,
+      "endFrame": 540,
+      "startSec": 11.67,
+      "endSec": 18
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    }
+  ],
+  "caption": "If you can’t write an agent’s job description, you’re not ready to build the agent.\n\nFour lines before any code:\n→ Tasks: which steps does it own?\n→ Tools: what can it read or change?\n→ Sign-off: which actions need a human?\n→ Review: how will you score its work?\n\n“Handles support” isn’t a job. “Drafts refund replies for review, reads orders but can’t issue refunds, scored weekly on past tickets” is. If you can’t fill a line, narrow the job or build a plain workflow.\n\nSave this for your next agent idea.\n\n#AIAgents #AgenticAI #AIProductManager #ProductManagement",
+  "hashtags": [
+    "#AIAgents",
+    "#AgenticAI",
+    "#AIProductManager",
+    "#ProductManagement"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next agent idea"
+  },
+  "coverHeadline": "Write the agent’s job description",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Scoping an agent by its owned tasks, tool access, approval points and review method before building reduces risk and vague requirements.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 23,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-040-write-the-agents-job-description-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-040-write-the-agents-job-description.mp4",
+    "cover": "output/covers/aipm-040-write-the-agents-job-description.png",
+    "caption": "output/captions/aipm-040-write-the-agents-job-description.txt",
+    "storyboard": "output/storyboards/aipm-040-write-the-agents-job-description.md",
+    "subtitles": "output/storyboards/aipm-040-write-the-agents-job-description.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-09T11:53:21.528Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-040-write-the-agents-job-description/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Could you write this agent’s job description?",
+      "2/ Tasks",
+      "3/ Tools",
+      "4/ Sign-off",
+      "5/ Review",
+      "6/ Vague vs specific example",
+      "7/ Save CTA"
+    ],
+    "followUpReel": "Format 10 (Decision checklist): which agent actions need human sign-off.",
+    "linkedin": "Post: the four-line agent job description, with a support-agent example rewritten from vague to specific."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

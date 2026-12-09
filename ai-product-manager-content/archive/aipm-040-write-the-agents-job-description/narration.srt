@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Could you write this agent's job description? If not, don't build it yet.
+
+2
+00:00:03,130 --> 00:00:11,600
+Four lines before any code. Tasks: which steps does it own? Tools: what can it read or change? Sign-off: which actions need a human? Review: how will you score its work? Can't fill a line? Narrow the job, or build a workflow.
+
+3
+00:00:11,800 --> 00:00:17,930
+Vague job, vague agent. Handles support becomes: drafts refund replies for a human to check. Uses our systems becomes: reads orders, can't refund. Gets it right becomes: scored weekly on past tickets.
+
+4
+00:00:18,130 --> 00:00:22,930
+If you can't describe the job, don't hire the agent. Save this for your next agent idea.
