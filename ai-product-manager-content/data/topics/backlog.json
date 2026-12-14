@@ -67,6 +67,7 @@
     {"id": "t057", "pillar": "D", "format": "myth-vs-reality", "status": "open", "topic": "Myth: the central AI team should own every AI feature", "angle": "The business team owns the outcome and the eval set, the platform team owns shared rails; name one owner per feature", "research": false},
     {"id": "t058", "pillar": "A", "format": "framework", "status": "open", "topic": "Price an AI feature for its heaviest users, not the average", "angle": "Cost one task, estimate usage at the median and the top 5%, then set limits or tiers before launch", "research": false},
     {"id": "t059", "pillar": "F", "format": "teardown", "status": "open", "topic": "Teardown: an AI meeting summary before you send it", "angle": "Check owners, decisions vs discussion, dropped objections and names; the summary is a draft until someone who was there signs it", "research": false},
-    {"id": "t060", "pillar": "D", "format": "a-vs-b", "status": "open", "topic": "Ban public AI tools or offer an approved one?", "angle": "Bans push AI use out of sight; an approved tool with three plain data rules makes it visible and safer", "research": false}
+    {"id": "t060", "pillar": "D", "format": "a-vs-b", "status": "open", "topic": "Ban public AI tools or offer an approved one?", "angle": "Bans push AI use out of sight; an approved tool with three plain data rules makes it visible and safer", "research": false},
+    {"id": "t061", "pillar": "C", "format": "decision-checklist", "status": "open", "topic": "Your agent retried. Did the action happen twice?", "angle": "Agents retry on timeouts; before a tool can write, make it safe to run twice: an ID per action, check before redoing, cap retries, log every attempt", "research": false}
   ]
 }

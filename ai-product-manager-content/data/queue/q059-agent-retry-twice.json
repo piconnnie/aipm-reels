@@ -1,0 +1,243 @@
+{
+  "brief": {
+    "topic": "Your agent retried. Did the action happen twice?",
+    "audience": "PMs and engineers giving an agent tools that change things",
+    "pillar": "C: Agentic AI",
+    "objective": "saves",
+    "format": "decision-checklist",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t061",
+    "targetDurationSec": 18,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Agents retry when a tool call times out, and a write that already succeeded can run again, so every action tool needs to be safe to run twice: an ID per action, a check before redoing, a retry cap and a log of every attempt.",
+  "hooks": [
+    {
+      "text": "Your agent retried. Did it pay twice?",
+      "angle": "Concrete consequence",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Names the failure in one line; the reel gives the checks that prevent it."
+    },
+    {
+      "text": "Timeouts don’t mean it didn’t happen.",
+      "angle": "Counter-intuition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "True and useful, but needs a second read; used in the checklist instead."
+    },
+    {
+      "text": "Every agent tool should survive a double click.",
+      "angle": "Analogy",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Nice image, less concrete about the risk."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (25/25): a concrete, costly failure anyone giving an agent write access will recognise, and the reel delivers four checks.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Your agent retried. / Did it pay twice? / Four checks before it can write.",
+      "voiceover": "Your agent retried. Did it pay twice? Four checks before it can write.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AGENT RETRIES",
+      "lines": [
+        {
+          "text": "Your agent"
+        },
+        {
+          "text": "retried. Did"
+        },
+        {
+          "text": "it pay twice?",
+          "highlight": true
+        }
+      ],
+      "sub": "Four checks before it can write.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "type": "checklist",
+      "durationInFrames": 290,
+      "purpose": "The four checks before an agent tool can write.",
+      "onScreen": "BEFORE IT CAN WRITE / Safe to run twice? / Send a unique ID with each action · Tool skips IDs it has already done · On timeout, check status first · Cap retries, then hand to a human / A timeout doesn’t mean it didn’t happen.",
+      "voiceover": "Before it can write: send a unique ID with each action. The tool skips IDs it has already done. On a timeout, check the status first. Cap retries, then hand to a human. A timeout doesn’t mean it didn’t happen.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 200."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "BEFORE IT CAN WRITE",
+      "headline": [
+        {
+          "text": "Safe to run"
+        },
+        {
+          "text": "twice?",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Send a unique ID with each action",
+        "Tool skips IDs it has already done",
+        "On timeout, check status first",
+        "Cap retries, then hand to a human"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "A timeout doesn’t mean it didn’t happen.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 202,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Every write must be safe to run twice. / Save this for your agent’s write tools",
+      "voiceover": "Every write must be safe to run twice. Save this for your agent’s write tools.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Every write"
+        },
+        {
+          "text": "must be safe"
+        },
+        {
+          "text": "to run twice.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your agent’s write tools",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AGENT RETRIES",
+    "headline": [
+      {
+        "text": "Make agent"
+      },
+      {
+        "text": "actions safe"
+      },
+      {
+        "text": "to retry",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A tool call times out. The agent retries. But the first call went through, so now the refund, email or order has happened twice.",
+    "body": [
+      "Before an agent tool can change anything:\n→ Send a unique ID with each action (an idempotency key)\n→ Make the tool skip an ID it has already processed\n→ On a timeout, check the status before trying again\n→ Cap retries, then hand off to a human\n→ Log every attempt, not just the last one",
+      "Reads can retry freely. Writes need to be safe to run twice."
+    ],
+    "cta": "Save this for your agent’s write tools.",
+    "hashtags": [
+      "#AIAgents",
+      "#AgenticAI",
+      "#AIProductManager",
+      "#AIEngineering",
+      "#LLMOps"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your agent’s write tools"
+  },
+  "claims": [
+    {
+      "text": "Agent tools that change things should be safe to run twice: a unique ID per action that the tool deduplicates, a status check before retrying after a timeout, a retry cap with human handoff, and a log of every attempt.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Your agent retried. Did it pay twice?",
+      "2/ A unique ID per action",
+      "3/ Tool skips IDs it has seen",
+      "4/ Timeout? Check status first",
+      "5/ Cap retries, hand to a human",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 4 (architecture): how an idempotency key flows from agent to tool to database.",
+    "linkedin": "Post: why agent retries duplicate real-world actions, and the four checks that make write tools safe to run twice."
+  }
+}
