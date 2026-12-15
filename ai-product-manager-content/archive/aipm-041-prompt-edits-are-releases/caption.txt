@@ -1,0 +1,13 @@
+“Just tweak the prompt” is how a fix for one complaint quietly breaks three other kinds of answer.
+
+In the illustrative example, “keep answers short” fixed long answers and also cut safety steps from how-to answers.
+
+Before a prompt change ships:
+→ Version it, with a note on why
+→ Re-run the full eval set
+→ Compare with the last version
+→ Roll out to a slice and keep a rollback
+
+Share with whoever owns the prompt.
+
+#AIProductManager #PromptEngineering #LLMEvaluation #ProductManagement

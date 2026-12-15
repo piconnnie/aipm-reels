@@ -1,0 +1,210 @@
+{
+  "contentId": "aipm-041-prompt-edits-are-releases",
+  "version": 1,
+  "generatedAt": "2026-12-15T19:56:12.921Z",
+  "pillar": "A: AI Product Management",
+  "format": "myth-vs-reality",
+  "objective": "shares",
+  "targetAudience": "PMs and engineers who edit production prompts",
+  "topic": "Myth: a prompt tweak is a small change",
+  "coreInsight": "A prompt edit changes behaviour across every case, not just the one you looked at, so version it, re-run the eval set and roll it out like a release.",
+  "hookVariants": [
+    {
+      "text": "That one-line prompt edit is a release.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Your prompt tweak broke something you didn’t test.",
+      "angle": "Warning",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "total": 20
+    },
+    {
+      "text": "Why “just tweak the prompt” goes wrong.",
+      "angle": "Explainer",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "That one-line prompt edit is a release.",
+  "selectionRationale": "Highest total (23/25): reframes a casual habit in five words, and the reel gives the release routine.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "That one-line prompt edit is a release. / Treat it like one.",
+      "voiceover": "That one-line prompt edit is a release. Treat it like one."
+    },
+    {
+      "scene": "what-happens",
+      "onScreen": "EXAMPLE · ILLUSTRATIVE / Fix one case, break others. / EDIT Added “keep answers short” · FIXED Long-answer complaints fixed · BROKE How-tos lost safety steps",
+      "voiceover": "An illustrative example. The edit: keep answers short. Fixed: the long-answer complaints. Broke: how-tos lost their safety steps."
+    },
+    {
+      "scene": "ship-like-code",
+      "onScreen": "SHIP PROMPTS LIKE CODE / Before a prompt change ships: / Version it, with a note on why · Re-run the full eval set · Compare with the last version · Roll out to a slice; keep rollback / No eval run, no prompt change in production.",
+      "voiceover": "Before a prompt change ships: version it, with a note on why. Re-run the full eval set. Compare with the last version. Roll out to a slice, and keep a rollback. No eval run, no prompt change in production."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Prompt edits are product changes. / Share with whoever owns the prompt",
+      "voiceover": "Prompt edits are product changes. Share with whoever owns the prompt."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "what-happens",
+      "type": "cards",
+      "startFrame": 90,
+      "endFrame": 220,
+      "startSec": 3,
+      "endSec": 7.33
+    },
+    {
+      "id": "ship-like-code",
+      "type": "checklist",
+      "startFrame": 220,
+      "endFrame": 480,
+      "startSec": 7.33,
+      "endSec": 16
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 480,
+      "endFrame": 630,
+      "startSec": 16,
+      "endSec": 21
+    }
+  ],
+  "caption": "“Just tweak the prompt” is how a fix for one complaint quietly breaks three other kinds of answer.\n\nIn the illustrative example, “keep answers short” fixed long answers and also cut safety steps from how-to answers.\n\nBefore a prompt change ships:\n→ Version it, with a note on why\n→ Re-run the full eval set\n→ Compare with the last version\n→ Roll out to a slice and keep a rollback\n\nShare with whoever owns the prompt.\n\n#AIProductManager #PromptEngineering #LLMEvaluation #ProductManagement",
+  "hashtags": [
+    "#AIProductManager",
+    "#PromptEngineering",
+    "#LLMEvaluation",
+    "#ProductManagement"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with whoever owns the prompt"
+  },
+  "coverHeadline": "Prompt edits are releases",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Prompt changes can affect behaviour beyond the case they target, so they should be versioned, evaluated against the full eval set and rolled out gradually.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "Example: adding 'keep answers short' fixed long answers but removed safety steps from how-to answers.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 21,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-041-prompt-edits-are-releases-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-041-prompt-edits-are-releases.mp4",
+    "cover": "output/covers/aipm-041-prompt-edits-are-releases.png",
+    "caption": "output/captions/aipm-041-prompt-edits-are-releases.txt",
+    "storyboard": "output/storyboards/aipm-041-prompt-edits-are-releases.md",
+    "subtitles": "output/storyboards/aipm-041-prompt-edits-are-releases.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-15T19:56:17.585Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-041-prompt-edits-are-releases/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ That one-line prompt edit is a release",
+      "2/ Fix one case, break others (illustrative)",
+      "3/ Version + note why",
+      "4/ Re-run the eval set",
+      "5/ Compare, slice rollout, rollback",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 7 (Build with me): a prompt changelog and eval diff in a spreadsheet.",
+    "linkedin": "Post: why prompt edits need the same release discipline as code, with a four-step routine."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

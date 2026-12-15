@@ -1,0 +1,36 @@
+{
+  "id": "aipm-041-prompt-edits-are-releases",
+  "createdAt": "2026-12-15T19:56:17.618Z",
+  "release": {
+    "tag": "reel-aipm-041-prompt-edits-are-releases",
+    "video": "aipm-041-prompt-edits-are-releases.mp4",
+    "cover": "aipm-041-prompt-edits-are-releases.jpg",
+    "contactSheet": "aipm-041-prompt-edits-are-releases-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "46d00965defa3cb8e9a5852f803b99e632019938f7ee8e40300f7d211dbb7ba3",
+    "cover": "ea1b38a0e06fcd842f92587b601fc3daf445108f72e19199b85816686d84eb52"
+  },
+  "durationSec": 21,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 41
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
