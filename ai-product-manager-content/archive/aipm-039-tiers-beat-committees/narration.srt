@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Myth: AI rules slow teams down.
+
+2
+00:00:03,130 --> 00:00:06,760
+The myth: every idea goes to committee, the same debate happens for every use case, and approval takes weeks.
+
+3
+00:00:06,960 --> 00:00:14,430
+The reality: a short intake sorts each use case into a tier decided once. Low risk goes ahead with logging. Medium gets a checklist. Only high risk gets full review.
+
+4
+00:00:14,630 --> 00:00:19,430
+Clear rules are faster than no rules. Send this to your AI governance lead.

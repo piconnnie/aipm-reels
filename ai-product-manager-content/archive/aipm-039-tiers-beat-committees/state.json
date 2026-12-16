@@ -1,0 +1,36 @@
+{
+  "id": "aipm-039-tiers-beat-committees",
+  "createdAt": "2026-11-29T07:52:15.835Z",
+  "release": {
+    "tag": "reel-aipm-039-tiers-beat-committees",
+    "video": "aipm-039-tiers-beat-committees.mp4",
+    "cover": "aipm-039-tiers-beat-committees.jpg",
+    "contactSheet": "aipm-039-tiers-beat-committees-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "0958601e753b381b5c9be266dc5a5a505996cf91e19d5925a8f4faf2027e27d9",
+    "cover": "64ea70b8d02328e737c90e12192a3143e9a0f0d52f009dad3e63688c9c7dedea"
+  },
+  "durationSec": 19.5,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
