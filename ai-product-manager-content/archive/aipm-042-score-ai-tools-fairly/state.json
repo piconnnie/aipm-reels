@@ -1,0 +1,36 @@
+{
+  "id": "aipm-042-score-ai-tools-fairly",
+  "createdAt": "2026-12-17T06:25:32.135Z",
+  "release": {
+    "tag": "reel-aipm-042-score-ai-tools-fairly",
+    "video": "aipm-042-score-ai-tools-fairly.mp4",
+    "cover": "aipm-042-score-ai-tools-fairly.jpg",
+    "contactSheet": "aipm-042-score-ai-tools-fairly-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "81a88350e45e4ad65b95858016c0a3c04dd339f29e52ce380ac190c1b92aab4b",
+    "cover": "2d85618380aa5f87d84230bb6d48f16a593902ebe919ec1e1352e6acd42982a5"
+  },
+  "durationSec": 21.67,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 41
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

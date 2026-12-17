@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Write the scorecard before the demo. Or the best demo wins.
+
+2
+00:00:03,130 --> 00:00:11,600
+Same test, both tools. Use the same set of your real tasks. Score blind: hide which tool answered. Log cost and wait time per task. Set the winning rule before you start. Vendors demo their best case. Test yours.
+
+3
+00:00:11,800 --> 00:00:16,600
+Illustrative example. The rule: switch only if the new tool passes three or more extra tasks. Result: fifteen versus sixteen of twenty. Decision: keep A, the gap is under the bar.
+
+4
+00:00:16,800 --> 00:00:21,600
+Set the bar before you see the scores. Save this for your next tool trial.
