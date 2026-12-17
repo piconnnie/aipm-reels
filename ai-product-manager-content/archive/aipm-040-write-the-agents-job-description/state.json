@@ -1,0 +1,36 @@
+{
+  "id": "aipm-040-write-the-agents-job-description",
+  "createdAt": "2026-12-09T11:53:21.574Z",
+  "release": {
+    "tag": "reel-aipm-040-write-the-agents-job-description",
+    "video": "aipm-040-write-the-agents-job-description.mp4",
+    "cover": "aipm-040-write-the-agents-job-description.jpg",
+    "contactSheet": "aipm-040-write-the-agents-job-description-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "4b90515dc98852da1f39f2699861cb135390f04f1510cd6b80a4b66273684aad",
+    "cover": "9401f94d6c2a090bae707c230c2cb54cb35027a6e357b0b130413c6a8e885966"
+  },
+  "durationSec": 23,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

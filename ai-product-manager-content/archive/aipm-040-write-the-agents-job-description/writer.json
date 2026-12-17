@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t020",
+    "pillar": "C",
+    "pillarName": "C: Agentic AI",
+    "format": "decision-checklist",
+    "research": false
+  },
+  "reelId": "aipm-040-write-the-agents-job-description",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

@@ -1,0 +1,13 @@
+If you can’t write an agent’s job description, you’re not ready to build the agent.
+
+Four lines before any code:
+→ Tasks: which steps does it own?
+→ Tools: what can it read or change?
+→ Sign-off: which actions need a human?
+→ Review: how will you score its work?
+
+“Handles support” isn’t a job. “Drafts refund replies for review, reads orders but can’t issue refunds, scored weekly on past tickets” is. If you can’t fill a line, narrow the job or build a plain workflow.
+
+Save this for your next agent idea.
+
+#AIAgents #AgenticAI #AIProductManager #ProductManagement
