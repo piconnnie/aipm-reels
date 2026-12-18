@@ -27,11 +27,11 @@
     "pr": 41
   },
   "publish": {
-    "status": "pending",
-    "mediaId": null,
-    "permalink": null,
-    "publishedAt": null,
-    "attempts": 0,
+    "status": "published",
+    "mediaId": "18159027088527426",
+    "permalink": "https://www.instagram.com/reel/DhGAR50F2zd/",
+    "publishedAt": "2026-12-18T14:49:44.833Z",
+    "attempts": 1,
     "lastError": null
   }
 }
