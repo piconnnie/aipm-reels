@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+That one-line prompt edit is a release. Treat it like one.
+
+2
+00:00:03,130 --> 00:00:07,260
+An illustrative example. The edit: keep answers short. Fixed: the long-answer complaints. Broke: how-tos lost their safety steps.
+
+3
+00:00:07,460 --> 00:00:15,930
+Before a prompt change ships: version it, with a note on why. Re-run the full eval set. Compare with the last version. Roll out to a slice, and keep a rollback. No eval run, no prompt change in production.
+
+4
+00:00:16,130 --> 00:00:20,930
+Prompt edits are product changes. Share with whoever owns the prompt.
