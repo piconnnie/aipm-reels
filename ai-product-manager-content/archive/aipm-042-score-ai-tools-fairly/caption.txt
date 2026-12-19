@@ -1,0 +1,13 @@
+If you decide how to judge after seeing the results, the best demo wins, not the best tool.
+
+A fair bake-off:
+→ The same set of your real tasks for both tools
+→ Blind scoring: hide which tool answered
+→ Cost and wait time logged per task
+→ The winning rule written down before you start
+
+Illustrative example: rule = switch only with 3+ more passes. Result 15 vs 16 of 20. Keep the current tool.
+
+Save this for your next tool trial.
+
+#AITools #AIProductManager #LLMEvaluation #ProductManagement

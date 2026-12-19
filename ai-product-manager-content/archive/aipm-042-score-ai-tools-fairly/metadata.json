@@ -1,0 +1,211 @@
+{
+  "contentId": "aipm-042-score-ai-tools-fairly",
+  "version": 1,
+  "generatedAt": "2026-12-17T06:25:24.842Z",
+  "pillar": "F: AI Tools and Experiments",
+  "format": "framework",
+  "objective": "saves",
+  "targetAudience": "PMs and team leads choosing between AI tools",
+  "topic": "How to compare two AI tools fairly",
+  "coreInsight": "Compare AI tools on the same real tasks, scored blind, with cost and latency logged and the decision rule fixed before anyone sees results.",
+  "hookVariants": [
+    {
+      "text": "Write the scorecard before the demo.",
+      "angle": "Instruction",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Your AI tool trial is rigged by accident.",
+      "angle": "Provocation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "total": 19
+    },
+    {
+      "text": "How to compare two AI tools fairly.",
+      "angle": "How-to",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "Write the scorecard before the demo.",
+  "selectionRationale": "Highest total (23/25): one clear action at a glance, and the reel shows why the rule must come first.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Write the scorecard before the demo. / Or the best demo wins.",
+      "voiceover": "Write the scorecard before the demo. Or the best demo wins."
+    },
+    {
+      "scene": "fair-test",
+      "onScreen": "A FAIR BAKE-OFF / Same test, both tools. / Same set of your real tasks · Score blind: hide which tool answered · Log cost and wait time per task · Set the winning rule before you start / Vendors demo their best case. Test yours.",
+      "voiceover": "Same test, both tools. Use the same set of your real tasks. Score blind: hide which tool answered. Log cost and wait time per task. Set the winning rule before you start. Vendors demo their best case. Test yours."
+    },
+    {
+      "scene": "example",
+      "onScreen": "EXAMPLE · ILLUSTRATIVE / The rule decides, not you. / RULE Switch only if 3+ more passes · RESULT A: 15 of 20 · B: 16 of 20 · DECISION Keep A. Gap is under the bar",
+      "voiceover": "Illustrative example. The rule: switch only if the new tool passes three or more extra tasks. Result: fifteen versus sixteen of twenty. Decision: keep A, the gap is under the bar."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Set the bar before you see the scores. / Save this for your next tool trial",
+      "voiceover": "Set the bar before you see the scores. Save this for your next tool trial."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "fair-test",
+      "type": "checklist",
+      "startFrame": 90,
+      "endFrame": 350,
+      "startSec": 3,
+      "endSec": 11.67
+    },
+    {
+      "id": "example",
+      "type": "cards",
+      "startFrame": 350,
+      "endFrame": 500,
+      "startSec": 11.67,
+      "endSec": 16.67
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 500,
+      "endFrame": 650,
+      "startSec": 16.67,
+      "endSec": 21.67
+    }
+  ],
+  "caption": "If you decide how to judge after seeing the results, the best demo wins, not the best tool.\n\nA fair bake-off:\n→ The same set of your real tasks for both tools\n→ Blind scoring: hide which tool answered\n→ Cost and wait time logged per task\n→ The winning rule written down before you start\n\nIllustrative example: rule = switch only with 3+ more passes. Result 15 vs 16 of 20. Keep the current tool.\n\nSave this for your next tool trial.\n\n#AITools #AIProductManager #LLMEvaluation #ProductManagement",
+  "hashtags": [
+    "#AITools",
+    "#AIProductManager",
+    "#LLMEvaluation",
+    "#ProductManagement"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next tool trial"
+  },
+  "coverHeadline": "Score AI tools fairly",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "AI tool comparisons are fairer with identical real tasks, blind scoring, logged cost and latency, and a decision rule set in advance.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "Rule of 3+ extra passes; result 15 of 20 vs 16 of 20.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 21.67,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-042-score-ai-tools-fairly-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-042-score-ai-tools-fairly.mp4",
+    "cover": "output/covers/aipm-042-score-ai-tools-fairly.png",
+    "caption": "output/captions/aipm-042-score-ai-tools-fairly.txt",
+    "storyboard": "output/storyboards/aipm-042-score-ai-tools-fairly.md",
+    "subtitles": "output/storyboards/aipm-042-score-ai-tools-fairly.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-17T06:25:32.089Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-042-score-ai-tools-fairly/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Write the scorecard before the demo",
+      "2/ Same real tasks",
+      "3/ Blind scoring",
+      "4/ Cost + wait time",
+      "5/ Rule set in advance",
+      "6/ Worked example (illustrative)",
+      "7/ Save CTA"
+    ],
+    "followUpReel": "Format 7 (Build with me): a blind scoring sheet for two tools.",
+    "linkedin": "Post: a four-rule template for AI tool bake-offs, and why the decision rule must be written first."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

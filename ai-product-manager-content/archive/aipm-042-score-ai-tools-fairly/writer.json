@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t040",
+    "pillar": "F",
+    "pillarName": "F: AI Tools and Experiments",
+    "format": "framework",
+    "research": false
+  },
+  "reelId": "aipm-042-score-ai-tools-fairly",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
