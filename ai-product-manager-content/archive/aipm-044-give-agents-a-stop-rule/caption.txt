@@ -1,0 +1,13 @@
+A demo agent runs a few steps and ends. A production agent hits a timeout and retries the same call until someone notices.
+
+Limits the demo never tested:
+→ A step budget per task
+→ A time and cost ceiling
+→ Stop after repeated failed calls
+→ Hand off to a human, with context
+
+Then design what the user sees when it stops. A clear handoff beats a spinner that never ends.
+
+Save this for your agent launch review.
+
+#AIAgents #AgenticAI #AIProductManager #LLMOps
