@@ -1,0 +1,12 @@
+If the old process still has to be done, the AI tool isn’t saving time. It’s adding a step.
+
+Common leftovers:
+→ A manual summary that’s still required
+→ The old approval form, unchanged
+→ Reports built the old way
+
+For each step the AI takes on, remove or merge an old one: make the AI draft the record, approve on the draft, feed the report from it.
+
+Share with whoever runs the rollout.
+
+#EnterpriseAI #AIAdoption #ChangeManagement #AIProductManagement
