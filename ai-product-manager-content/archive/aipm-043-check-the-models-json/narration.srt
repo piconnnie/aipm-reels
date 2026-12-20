@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+The model returned JSON. Check it anyway.
+
+2
+00:00:03,130 --> 00:00:10,600
+The model returns JSON text. Your code checks it against a schema. If it fails, retry once with the error. Still invalid? Use a safe fallback. Only then does your app act on it.
+
+3
+00:00:10,800 --> 00:00:19,260
+Valid JSON can still be wrong. Check required fields are present and typed, values are in allowed ranges, and IDs exist in your system. Log every failure and retry. Strict output modes fix the shape; your code checks the meaning.
+
+4
+00:00:19,460 --> 00:00:24,260
+Trust the check, not the model. Send this to your backend lead.

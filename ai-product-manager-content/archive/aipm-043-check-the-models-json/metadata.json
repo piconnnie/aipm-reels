@@ -1,0 +1,204 @@
+{
+  "contentId": "aipm-043-check-the-models-json",
+  "version": 1,
+  "generatedAt": "2026-12-18T05:47:25.559Z",
+  "pillar": "B: GenAI Product Delivery",
+  "format": "architecture",
+  "objective": "saves",
+  "targetAudience": "PMs and engineers wiring LLM output into product logic",
+  "topic": "The model returned JSON. Validate it anyway",
+  "coreInsight": "Treat model output as untrusted input: validate shape and meaning, retry once with the error, fall back safely, and only then let code act on it.",
+  "hookVariants": [
+    {
+      "text": "The model returned JSON. Check it anyway.",
+      "angle": "Practical warning",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 23
+    },
+    {
+      "text": "Valid JSON, wrong refund amount.",
+      "angle": "Failure example",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "total": 21
+    },
+    {
+      "text": "Don’t let model output touch your database.",
+      "angle": "Rule",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "The model returned JSON. Check it anyway.",
+  "selectionRationale": "Highest total (23/25): names a moment every builder hits, and the reel shows exactly where the check goes.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "The model returned JSON. Check it anyway. / Valid format isn’t valid data.",
+      "voiceover": "The model returned JSON. Check it anyway."
+    },
+    {
+      "scene": "flow",
+      "onScreen": "STRUCTURED OUTPUT / Where the check sits. / Model output → Schema check → Retry with error → Safe fallback → App acts on it / Never pass unchecked output to code.",
+      "voiceover": "The model returns JSON text. Your code checks it against a schema. If it fails, retry once with the error. Still invalid? Use a safe fallback. Only then does your app act on it."
+    },
+    {
+      "scene": "beyond-shape",
+      "onScreen": "CHECK MORE THAN SHAPE / Valid JSON can still be wrong. / Required fields present and typed · Values inside allowed ranges · IDs exist in your system · Log every failure and retry / Strict output modes fix the shape. Your code checks the meaning.",
+      "voiceover": "Valid JSON can still be wrong. Check required fields are present and typed, values are in allowed ranges, and IDs exist in your system. Log every failure and retry. Strict output modes fix the shape; your code checks the meaning."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Trust the check, not the model. / Send this to your backend lead",
+      "voiceover": "Trust the check, not the model. Send this to your backend lead."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "flow",
+      "type": "diagram",
+      "startFrame": 90,
+      "endFrame": 320,
+      "startSec": 3,
+      "endSec": 10.67
+    },
+    {
+      "id": "beyond-shape",
+      "type": "checklist",
+      "startFrame": 320,
+      "endFrame": 580,
+      "startSec": 10.67,
+      "endSec": 19.33
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 580,
+      "endFrame": 730,
+      "startSec": 19.33,
+      "endSec": 24.33
+    }
+  ],
+  "caption": "Model output is untrusted input, even when it’s perfectly formatted JSON.\n\nPut a check between the model and your code:\n→ Schema check: fields and types\n→ Retry once, passing the error back\n→ Safe fallback if it’s still invalid\n→ Only then let the app act\n\nShape isn’t meaning. Also check value ranges, that IDs exist in your system, and log every failure so you can see what breaks.\n\nSend this to your backend lead.\n\n#GenerativeAI #LLM #AIEngineering #AIProductManagement",
+  "hashtags": [
+    "#GenerativeAI",
+    "#LLM",
+    "#AIEngineering",
+    "#AIProductManagement"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to your backend lead"
+  },
+  "coverHeadline": "Check the model’s JSON",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "LLM structured output should be validated for schema and semantic correctness before application code acts on it, with retry and fallback paths.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 24.33,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-043-check-the-models-json-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-043-check-the-models-json.mp4",
+    "cover": "output/covers/aipm-043-check-the-models-json.png",
+    "caption": "output/captions/aipm-043-check-the-models-json.txt",
+    "storyboard": "output/storyboards/aipm-043-check-the-models-json.md",
+    "subtitles": "output/storyboards/aipm-043-check-the-models-json.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-18T05:47:34.609Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-043-check-the-models-json/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ The model returned JSON. Check it anyway",
+      "2/ Where the check sits",
+      "3/ Retry with the error, then fallback",
+      "4/ Check meaning, not just shape",
+      "5/ Share CTA"
+    ],
+    "followUpReel": "Format 3 (Mistake): letting an agent act on unvalidated tool arguments.",
+    "linkedin": "Post: a simple validation layer for LLM output, and the semantic checks strict output modes don't cover."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

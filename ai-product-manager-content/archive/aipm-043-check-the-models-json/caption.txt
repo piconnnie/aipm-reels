@@ -1,0 +1,13 @@
+Model output is untrusted input, even when it’s perfectly formatted JSON.
+
+Put a check between the model and your code:
+→ Schema check: fields and types
+→ Retry once, passing the error back
+→ Safe fallback if it’s still invalid
+→ Only then let the app act
+
+Shape isn’t meaning. Also check value ranges, that IDs exist in your system, and log every failure so you can see what breaks.
+
+Send this to your backend lead.
+
+#GenerativeAI #LLM #AIEngineering #AIProductManagement
