@@ -1,0 +1,15 @@
+A “92% confident” badge looks helpful, but it doesn’t tell users what to check, and raw model scores often aren’t well calibrated.
+
+What helps users judge an AI answer:
+→ Each claim linked to the source it came from
+→ A plain “check this” note when support is weak
+→ A percentage only if you’ve tested that it’s calibrated
+→ Checking that takes one click, not a new search
+
+Design for verification, not just trust.
+
+(The 1 in 5 vs 3 in 5 in the reel is illustrative, not study data.)
+
+Save this for your next AI UX review.
+
+#AIProductManagement #AIUX #ProductDesign #GenAI #ResponsibleAI
