@@ -1,0 +1,394 @@
+{
+  "brief": {
+    "topic": "Measuring the AI step instead of the whole task",
+    "audience": "PMs measuring the impact of AI features",
+    "pillar": "A: AI Product Management",
+    "objective": "shares",
+    "format": "mistake",
+    "technicalDepth": "beginner",
+    "constraints": [
+      "Minutes in the comparison are illustrative and labelled on screen and in caption"
+    ],
+    "backlogId": "t062",
+    "targetDurationSec": 26,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "An AI draft can arrive in seconds while checking, fixing and redoing it makes the whole job slower, so measure time from starting the task to a finished result and compare it with the old way, not just the model step.",
+  "hooks": [
+    {
+      "text": "Fast draft. Slower task.",
+      "angle": "Contrast",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Names the gap in four words; the reel shows where the time goes."
+    },
+    {
+      "text": "You timed the wrong thing.",
+      "angle": "Accusation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Curious but vague on frame 0."
+    },
+    {
+      "text": "Seconds to draft. Minutes to fix.",
+      "angle": "Numbers contrast",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Good, but too long for the hook layout."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): a short contrast most AI PMs recognise, and the reel gives the metric to use instead.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Fast draft. Slower task. / You timed the wrong thing.",
+      "voiceover": "Fast draft. Slower task. You timed the wrong thing.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI METRICS",
+      "lines": [
+        {
+          "text": "Fast draft."
+        },
+        {
+          "text": "Slower",
+          "highlight": true
+        },
+        {
+          "text": "task.",
+          "highlight": true
+        }
+      ],
+      "sub": "You timed the wrong thing.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "timed",
+      "type": "cards",
+      "durationInFrames": 160,
+      "purpose": "Show the mistake: only the AI step gets measured.",
+      "onScreen": "WHAT GOT MEASURED / Only the AI step was timed. / TIMED Draft ready in seconds · NOT TIMED Checking every fact · NOT TIMED Fixing tone and format · NOT TIMED Redoing what it got wrong",
+      "voiceover": "The dashboard timed the draft: ready in seconds. Nobody timed checking every fact, fixing the tone and format, or redoing what it got wrong.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards.",
+        "animation": "Cards pop every 18 frames from 10."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHAT GOT MEASURED",
+      "headline": [
+        {
+          "text": "Only the AI step"
+        },
+        {
+          "text": "was timed.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 18,
+      "cards": [
+        {
+          "text": "Draft ready in seconds",
+          "status": "pass",
+          "tag": "TIMED"
+        },
+        {
+          "text": "Checking every fact",
+          "status": "warn",
+          "tag": "NOT TIMED"
+        },
+        {
+          "text": "Fixing tone and format",
+          "status": "warn",
+          "tag": "NOT TIMED"
+        },
+        {
+          "text": "Redoing what it got wrong",
+          "status": "warn",
+          "tag": "NOT TIMED"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 34,
+          "kind": "low"
+        },
+        {
+          "at": 52,
+          "kind": "low"
+        },
+        {
+          "at": 70,
+          "kind": "low"
+        }
+      ]
+    },
+    {
+      "id": "whole-task",
+      "type": "table",
+      "durationInFrames": 260,
+      "purpose": "The better approach: time the task end to end.",
+      "onScreen": "TIME THE WHOLE TASK / Start to finished result. / Start → User opens the task / Review → Time spent checking / Done → Result sent or saved",
+      "voiceover": "Start the clock when the user opens the task, not when the model is called. Count the time spent checking and fixing. Stop when the result is sent or saved. Then compare with the old way, and track how often users redo it.",
+      "storyboard": {
+        "visual": "Legend STEP → MEASURE → WHY; three rows; two notes.",
+        "animation": "Rows at 30/75/120; notes at 180/210."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TIME THE WHOLE TASK",
+      "headline": [
+        {
+          "text": "Start to"
+        },
+        {
+          "text": "finished result.",
+          "highlight": true
+        }
+      ],
+      "columns": [
+        "STEP",
+        "MEASURE",
+        "WHY"
+      ],
+      "rows": [
+        {
+          "input": "Start",
+          "expected": "User opens the task",
+          "passIf": "Not the model call"
+        },
+        {
+          "input": "Review",
+          "expected": "Checking and fixing",
+          "passIf": "The hidden cost"
+        },
+        {
+          "input": "Done",
+          "expected": "Result sent or saved",
+          "passIf": "The real finish line"
+        }
+      ],
+      "rowStart": 30,
+      "rowStagger": 45,
+      "notes": [
+        "Compare against the old way",
+        "Track how often users redo it"
+      ],
+      "notesStart": 180,
+      "notesStagger": 30,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 32,
+          "kind": "tick"
+        },
+        {
+          "at": 77,
+          "kind": "tick"
+        },
+        {
+          "at": 122,
+          "kind": "tick"
+        },
+        {
+          "at": 182,
+          "kind": "tick"
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "type": "comparison",
+      "durationInFrames": 165,
+      "purpose": "Show that a fast AI step can still mean a slower task (illustrative).",
+      "onScreen": "ONE REPORT, START TO SENT [ILLUSTRATIVE] / OLD WAY 20 min / WITH AI, WHOLE TASK 24 min / Fast draft. Slower task.",
+      "voiceover": "Illustrative: the old way took twenty minutes. With AI, the draft took one minute, but the whole task took twenty-four. Fast draft, slower task.",
+      "storyboard": {
+        "visual": "ILLUSTRATIVE badge; warning bar vs success bar; conclusion.",
+        "animation": "Left at 4, right at 30 with count-up; conclusion at 84."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "ONE REPORT, START TO SENT",
+      "illustrativeLabel": "ILLUSTRATIVE",
+      "left": {
+        "label": "OLD WAY",
+        "value": "20 min",
+        "ratio": 0.83,
+        "tone": "success",
+        "caption": "Written by hand"
+      },
+      "right": {
+        "label": "WITH AI, WHOLE TASK",
+        "value": "24 min",
+        "ratio": 1,
+        "tone": "warning",
+        "caption": "1 min draft, 23 min fixing"
+      },
+      "rightAt": 30,
+      "conclusion": [
+        {
+          "text": "Fast draft."
+        },
+        {
+          "text": "Slower task.",
+          "highlight": true
+        }
+      ],
+      "conclusionAt": 84,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 10,
+          "kind": "tick"
+        },
+        {
+          "at": 36,
+          "kind": "chime"
+        },
+        {
+          "at": 86,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Time the task, not the AI step. / Share with your AI metrics owner",
+      "voiceover": "Time the task, not the AI step. Share with your AI metrics owner.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Time the task,"
+        },
+        {
+          "text": "not the"
+        },
+        {
+          "text": "AI step.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share with your AI metrics owner",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI METRICS",
+    "headline": [
+      {
+        "text": "Time the"
+      },
+      {
+        "text": "whole task",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "The AI step takes seconds. The checking, fixing and redoing after it often don’t show up on any dashboard.",
+    "body": [
+      "Time the whole task instead:\n→ Start when the user opens the task, not at the model call\n→ Count the time spent checking and fixing\n→ Stop when the result is sent or saved\n→ Compare with how long it took before AI\n→ Track how often users redo it",
+      "If the whole task isn’t faster, the feature isn’t saving time yet. Find which step is slow and fix that.",
+      "(20 vs 24 minutes in the reel is illustrative, not real data.)"
+    ],
+    "cta": "Share with your AI metrics owner.",
+    "hashtags": [
+      "#AIProductManagement",
+      "#ProductMetrics",
+      "#GenAI",
+      "#ProductManagement",
+      "#AIUX"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with your AI metrics owner"
+  },
+  "claims": [
+    {
+      "text": "Measuring only the AI generation step hides review and rework time; AI features should be measured on end-to-end task time compared with the previous way of working.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "A report took 20 minutes by hand and 24 minutes with AI (1 minute draft, 23 minutes fixing).",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Fast draft. Slower task.",
+      "2/ What usually gets timed",
+      "3/ What doesn’t",
+      "4/ Time start to finished result",
+      "5/ 20 vs 24 min (illustrative)",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 9 (Build with me): log start, review and done events for one AI feature.",
+    "linkedin": "Post: why time-to-draft flatters AI features, and how to measure time to a finished task instead."
+  }
+}

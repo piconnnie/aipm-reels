@@ -1,0 +1,270 @@
+{
+  "brief": {
+    "topic": "Route each request to the cheapest model that passes",
+    "audience": "PMs and engineers running LLM features at scale",
+    "pillar": "B: GenAI Product Delivery",
+    "objective": "saves",
+    "format": "architecture",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t063",
+    "targetDurationSec": 17,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Sending every request to the largest model wastes money and time; sort requests by difficulty, try a small model first, check its output automatically and escalate to the large model only when the check fails, and prove each route on your eval set.",
+  "hooks": [
+    {
+      "text": "Not every request needs your biggest model.",
+      "angle": "Plain truth",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear on frame 0; the reel shows the routing."
+    },
+    {
+      "text": "Your biggest model is answering “thanks”.",
+      "angle": "Absurd image",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "notes": "Funny, but slightly exaggerated."
+    },
+    {
+      "text": "Small model first. Big model on fail.",
+      "angle": "Rule up front",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Gives away the answer before the reel does."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): a cost and speed lever most teams leave unused, shown as one simple pipeline.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Not every request needs your biggest model. / Route by difficulty instead.",
+      "voiceover": "Not every request needs your biggest model. Route by difficulty instead.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "MODEL ROUTING",
+      "lines": [
+        {
+          "text": "Not every"
+        },
+        {
+          "text": "request needs"
+        },
+        {
+          "text": "your biggest",
+          "highlight": true
+        },
+        {
+          "text": "model.",
+          "highlight": true
+        }
+      ],
+      "sub": "Route by difficulty instead.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "type": "diagram",
+      "durationInFrames": 260,
+      "purpose": "Show a small-model-first routing pipeline with an output check.",
+      "onScreen": "MODEL ROUTING / Small model first. Escalate on fail. / Request → Sort by difficulty → Small model → Check output → Large model / Without the check, routing just ships cheaper mistakes.",
+      "voiceover": "A request comes in. Sort it by difficulty with simple rules. Easy asks go to a small model. Check the output automatically: format, sources, policy. Only if the check fails, send it to the large model. Without the check, routing just ships cheaper mistakes.",
+      "storyboard": {
+        "visual": "Vertical pipeline of 5 nodes with flow pulse; amber callout on node 4.",
+        "animation": "Nodes every 18 frames from 20; callout at 140."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "MODEL ROUTING",
+      "headline": [
+        {
+          "text": "Small model first."
+        },
+        {
+          "text": "Escalate on fail.",
+          "highlight": true
+        }
+      ],
+      "nodes": [
+        {
+          "label": "Request",
+          "detail": "any user ask"
+        },
+        {
+          "label": "Sort by difficulty",
+          "detail": "simple rules"
+        },
+        {
+          "label": "Small model",
+          "detail": "easy asks",
+          "tone": "success"
+        },
+        {
+          "label": "Check output",
+          "detail": "format, policy",
+          "tone": "warning"
+        },
+        {
+          "label": "Large model",
+          "detail": "only on fail"
+        }
+      ],
+      "nodeStart": 20,
+      "nodeStagger": 18,
+      "callout": {
+        "nodeIndex": 3,
+        "text": "Without the check, routing just ships cheaper mistakes.",
+        "at": 140
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 23,
+          "kind": "tick"
+        },
+        {
+          "at": 41,
+          "kind": "tick"
+        },
+        {
+          "at": 59,
+          "kind": "tick"
+        },
+        {
+          "at": 77,
+          "kind": "tick"
+        },
+        {
+          "at": 95,
+          "kind": "tick"
+        },
+        {
+          "at": 142,
+          "kind": "low"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Small model first. Check. Then escalate. / Save this for your next cost review",
+      "voiceover": "Small model first. Check. Then escalate. Save this for your next cost review.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Small model"
+        },
+        {
+          "text": "first. Check."
+        },
+        {
+          "text": "Then escalate.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next cost review",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "MODEL ROUTING",
+    "headline": [
+      {
+        "text": "Route to the"
+      },
+      {
+        "text": "small model",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "If every request goes to your largest model, you’re paying top price for “reset my password”.",
+    "body": [
+      "A simple routing setup:\n→ Sort requests by difficulty (start with simple rules)\n→ Send easy ones to a small, fast model\n→ Check the output automatically: format, sources, policy\n→ Escalate to the large model only when the check fails",
+      "Before you switch it on, run your eval set through each route and compare quality, cost and latency. Keep the route only if quality holds."
+    ],
+    "cta": "Save this for your next cost review.",
+    "hashtags": [
+      "#GenAI",
+      "#LLMOps",
+      "#AIEngineering",
+      "#AIProductManagement",
+      "#LLM"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next cost review"
+  },
+  "claims": [
+    {
+      "text": "Routing easy requests to a smaller model, checking the output and escalating failures to a larger model can cut cost and latency, provided each route is validated on an eval set.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Not every request needs your biggest model",
+      "2/ Sort by difficulty",
+      "3/ Small model first",
+      "4/ Check the output",
+      "5/ Escalate on fail",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 1 (The Mistake): routing without an output check.",
+    "linkedin": "Post: a four-step model routing setup and how to prove it on your eval set before switching it on."
+  }
+}

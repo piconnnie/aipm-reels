@@ -1,0 +1,333 @@
+{
+  "brief": {
+    "topic": "Edit, undo, report: three controls every AI output needs",
+    "audience": "PMs and designers shipping AI features",
+    "pillar": "A: AI Product Management",
+    "objective": "saves",
+    "format": "framework",
+    "technicalDepth": "beginner",
+    "constraints": [
+      "The email example is invented for illustration and labelled on screen"
+    ],
+    "backlogId": "t066",
+    "targetDurationSec": 25,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Every AI output should let users edit it in place, undo anything the AI did, and report a bad result in one tap; each control protects the user and also tells the team where quality is failing.",
+  "hooks": [
+    {
+      "text": "Every AI output needs 3 buttons.",
+      "angle": "Concrete rule",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Specific and visual; the reel names the three."
+    },
+    {
+      "text": "Users can’t fix it? They’ll stop using it.",
+      "angle": "Consequence",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "True but generic."
+    },
+    {
+      "text": "Your best AI metric is a button.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "notes": "Curious, but overpromises."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): a simple, checkable design rule that also gives the team a quality signal.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Every AI output needs 3 buttons. / Edit. Undo. Report.",
+      "voiceover": "Every AI output needs 3 buttons. Edit. Undo. Report.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI UX",
+      "lines": [
+        {
+          "text": "Every AI"
+        },
+        {
+          "text": "output needs"
+        },
+        {
+          "text": "3 buttons.",
+          "highlight": true
+        }
+      ],
+      "sub": "Edit. Undo. Report.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "controls",
+      "type": "checklist",
+      "durationInFrames": 220,
+      "purpose": "The three controls.",
+      "onScreen": "THE THREE CONTROLS / Give users the last word. / Edit: fix the output in place · Undo: reverse anything the AI did · Report: flag a bad result in one tap / Each control protects the user and tells you what broke.",
+      "voiceover": "Edit: let users fix the output in place. Undo: let them reverse anything the AI did. Report: let them flag a bad result in one tap. Each control protects the user and tells you what broke.",
+      "storyboard": {
+        "visual": "3 numbered items; cyan rule box.",
+        "animation": "Items every 45 frames from 24; rule at 167."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE THREE CONTROLS",
+      "headline": [
+        {
+          "text": "Give users"
+        },
+        {
+          "text": "the last word.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Edit: fix the output in place",
+        "Undo: reverse anything the AI did",
+        "Report: flag a bad result in one tap"
+      ],
+      "itemStart": 24,
+      "itemStagger": 45,
+      "rule": "Each control protects the user and tells you what broke.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 72,
+          "kind": "tick"
+        },
+        {
+          "at": 117,
+          "kind": "tick"
+        },
+        {
+          "at": 169,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "type": "cards",
+      "durationInFrames": 240,
+      "purpose": "Worked example: what each control use tells the team (illustrative).",
+      "onScreen": "EXAMPLE · ILLUSTRATIVE / What each click tells you. / EDIT Rewrote the opening → SIGNAL Tone is off · UNDO Took back a sent reply → SIGNAL It acted too soon · REPORT Flagged a wrong date → SIGNAL Fact error: add to evals",
+      "voiceover": "An illustrative AI email assistant. A user rewrote the opening: the tone is off. Someone took back a sent reply: it acted too soon. Someone flagged a wrong date: that’s a fact error to add to your evals.",
+      "storyboard": {
+        "visual": "Kicker + headline; 3 tagged cards that flip to the signal.",
+        "animation": "Cards pop every 16 frames from 10; flips every 36 frames from 70."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "EXAMPLE · ILLUSTRATIVE",
+      "headline": [
+        {
+          "text": "What each click"
+        },
+        {
+          "text": "tells you.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "Rewrote the opening",
+          "status": "unknown",
+          "tag": "EDIT",
+          "swap": {
+            "text": "Tone is off",
+            "tag": "SIGNAL",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "Took back a sent reply",
+          "status": "unknown",
+          "tag": "UNDO",
+          "swap": {
+            "text": "It acted too soon",
+            "tag": "SIGNAL",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "Flagged a wrong date",
+          "status": "unknown",
+          "tag": "REPORT",
+          "swap": {
+            "text": "Fact error: add to evals",
+            "tag": "SIGNAL",
+            "status": "pass"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 32,
+          "kind": "tick"
+        },
+        {
+          "at": 48,
+          "kind": "tick"
+        },
+        {
+          "at": 77,
+          "kind": "low"
+        },
+        {
+          "at": 113,
+          "kind": "low"
+        },
+        {
+          "at": 149,
+          "kind": "low"
+        }
+      ],
+      "swapStart": 70,
+      "swapStagger": 36
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Ship edit, undo, report. Learn from it. / Save this for your next AI feature",
+      "voiceover": "Ship edit, undo, report. Learn from it. Save this for your next AI feature.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ship edit,"
+        },
+        {
+          "text": "undo, report."
+        },
+        {
+          "text": "Learn from it.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next AI feature",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI UX",
+    "headline": [
+      {
+        "text": "Edit, undo,"
+      },
+      {
+        "text": "report",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "An AI output users can’t change is a gamble. Three controls turn it into a draft they trust, and a signal you can use.",
+    "body": [
+      "Give every AI output:\n→ Edit: fix it in place\n→ Undo: reverse anything the AI did\n→ Report: flag a bad result in one tap",
+      "Then read the signals:\n→ Lots of edits to the same part = a quality gap\n→ Undos = the AI acted too soon\n→ Reports = new cases for your eval set",
+      "(The email assistant in the reel is an illustrative example.)"
+    ],
+    "cta": "Save this for your next AI feature.",
+    "hashtags": [
+      "#AIProductManagement",
+      "#AIUX",
+      "#ProductDesign",
+      "#GenAI",
+      "#ProductManagement"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next AI feature"
+  },
+  "claims": [
+    {
+      "text": "AI outputs should offer edit, undo and report controls; how often each is used is a useful signal of where quality is failing.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "The AI email assistant example (rewritten opening, undone reply, flagged date) is invented for illustration.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Every AI output needs 3 buttons",
+      "2/ Edit",
+      "3/ Undo",
+      "4/ Report",
+      "5/ What each click tells you",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 9 (Build with me): a weekly dashboard of edits, undos and reports.",
+    "linkedin": "Post: edit, undo, report as a minimum bar for AI outputs, and how to turn each into a quality metric."
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "brief": {
+    "topic": "Five questions before you sign an AI vendor",
+    "audience": "Enterprise PMs, procurement and IT leads buying AI products",
+    "pillar": "D: Enterprise AI",
+    "objective": "saves",
+    "format": "decision-checklist",
+    "technicalDepth": "beginner",
+    "constraints": [],
+    "backlogId": "t065",
+    "targetDurationSec": 18,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "An AI vendor demo shows capability, not terms; before signing, get written answers on training use of your data, storage location and retention, notice of model changes, the right to run your own eval set, and how to export your data and leave.",
+  "hooks": [
+    {
+      "text": "Before you sign an AI vendor, ask five things.",
+      "angle": "Checklist promise",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear promise; the reel delivers the list."
+    },
+    {
+      "text": "The demo won’t tell you this.",
+      "angle": "Curiosity gap",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Intriguing but vague."
+    },
+    {
+      "text": "Your AI vendor changed the model. Did they tell you?",
+      "angle": "Scenario",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Too long for frame 0, and only covers one question."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): practical and saveable, with a clear promise the checklist keeps.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Before you sign an AI vendor, ask five things. / The demo won’t tell you.",
+      "voiceover": "Before you sign an AI vendor, ask five things. The demo won’t tell you.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI PROCUREMENT",
+      "lines": [
+        {
+          "text": "Before you"
+        },
+        {
+          "text": "sign an AI"
+        },
+        {
+          "text": "vendor, ask"
+        },
+        {
+          "text": "five things.",
+          "highlight": true
+        }
+      ],
+      "sub": "The demo won’t tell you.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "checklist",
+      "durationInFrames": 300,
+      "purpose": "Five questions to get answered in writing.",
+      "onScreen": "FIVE QUESTIONS / Get the answers in writing. / Is our data used to train their models? · Where is it stored, and for how long? · Will they tell us before the model changes? · Can we run our own eval set before signing? · How do we export our data and leave? / If they can’t answer in writing, it isn’t an answer.",
+      "voiceover": "Ask: is our data used to train their models? Where is it stored, and for how long? Will they tell us before the model changes? Can we run our own eval set before signing? And how do we export our data and leave? If they can’t answer in writing, it isn’t an answer.",
+      "storyboard": {
+        "visual": "5 numbered items; cyan rule box.",
+        "animation": "Items every 40 frames from 24; rule at 232."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "FIVE QUESTIONS",
+      "headline": [
+        {
+          "text": "Get the answers"
+        },
+        {
+          "text": "in writing.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Is our data used to train their models?",
+        "Where is it stored, and for how long?",
+        "Will they tell us before the model changes?",
+        "Can we run our own eval set before signing?",
+        "How do we export our data and leave?"
+      ],
+      "itemStart": 24,
+      "itemStagger": 40,
+      "rule": "If they can’t answer in writing, it isn’t an answer.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 67,
+          "kind": "tick"
+        },
+        {
+          "at": 107,
+          "kind": "tick"
+        },
+        {
+          "at": 147,
+          "kind": "tick"
+        },
+        {
+          "at": 187,
+          "kind": "tick"
+        },
+        {
+          "at": 234,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "No written answers, no signature. / Save this for your next vendor review",
+      "voiceover": "No written answers, no signature. Save this for your next vendor review.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "No written"
+        },
+        {
+          "text": "answers, no"
+        },
+        {
+          "text": "signature.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next vendor review",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI PROCUREMENT",
+    "headline": [
+      {
+        "text": "Five vendor"
+      },
+      {
+        "text": "questions",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "An AI demo shows what the product can do. It doesn’t show what happens to your data, or what changes after you sign.",
+    "body": [
+      "Get written answers to these:\n→ Is our data used to train their models?\n→ Where is it stored, and for how long?\n→ Will they tell us before the model changes?\n→ Can we run our own eval set before signing?\n→ How do we export our data and leave?",
+      "A model change can shift answers overnight, so notice and your own eval set matter as much as the price.",
+      "Not legal advice: involve your legal and security teams on the contract wording."
+    ],
+    "cta": "Save this for your next vendor review.",
+    "hashtags": [
+      "#EnterpriseAI",
+      "#AIGovernance",
+      "#Procurement",
+      "#AIProductManagement",
+      "#GenAI"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next vendor review"
+  },
+  "claims": [
+    {
+      "text": "Before buying an AI product, enterprises should get written answers on training use of their data, data location and retention, notice of model changes, the ability to run their own evaluation, and data export and exit.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Five questions before you sign an AI vendor",
+      "2/ Training on our data?",
+      "3/ Where and how long?",
+      "4/ Model change notice?",
+      "5/ Our eval set, and our exit",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 9 (Build with me): a one-page AI vendor scorecard.",
+    "linkedin": "Post: the five written answers to get from any AI vendor before signing, and why model-change notice matters."
+  }
+}

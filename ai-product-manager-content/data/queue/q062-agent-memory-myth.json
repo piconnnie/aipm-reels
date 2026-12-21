@@ -1,0 +1,351 @@
+{
+  "brief": {
+    "topic": "Myth: give an agent memory and it gets smarter",
+    "audience": "PMs and engineers adding memory to AI agents and assistants",
+    "pillar": "C: Agentic AI",
+    "objective": "saves",
+    "format": "myth-vs-reality",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t064",
+    "targetDurationSec": 25,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Agent memory stores mistakes and stale facts as readily as useful ones, so decide what is worth saving, show users what was remembered, let them edit or delete it, and expire notes that go stale.",
+  "hooks": [
+    {
+      "text": "Memory won’t make your agent smarter.",
+      "angle": "Myth bust",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Challenges a popular assumption; the reel shows what to do instead."
+    },
+    {
+      "text": "Your agent remembers the wrong things.",
+      "angle": "Warning",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Strong, but less of a promise."
+    },
+    {
+      "text": "Turning on memory isn’t a feature.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Abstract on frame 0."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): a common belief about agent memory, corrected with design steps anyone can apply.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Memory won’t make your agent smarter. / It remembers mistakes too.",
+      "voiceover": "Memory won’t make your agent smarter. It remembers mistakes too.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AGENT MEMORY",
+      "lines": [
+        {
+          "text": "Memory won’t"
+        },
+        {
+          "text": "make your"
+        },
+        {
+          "text": "agent"
+        },
+        {
+          "text": "smarter.",
+          "highlight": true
+        }
+      ],
+      "sub": "It remembers mistakes too.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "myth",
+      "type": "cards",
+      "durationInFrames": 254,
+      "purpose": "Show the myth as practised, then flip each card to the reality.",
+      "onScreen": "THE MYTH, IN PRACTICE / Save everything. It’ll learn. / MYTH It remembers what matters → REALITY It saves what it’s told · MYTH Old facts stay true → REALITY Stale notes keep being used · MYTH Wrong notes fix themselves → REALITY A bad note repeats forever · MYTH Users know what it kept → REALITY Most can’t see or edit it",
+      "voiceover": "The myth: it remembers what matters, old facts stay true, wrong notes fix themselves, and users know what it kept. The reality: it saves whatever it’s told, stale notes keep being used, a bad note repeats forever, and most users can’t see or edit it.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards that flip to the reality.",
+        "animation": "Cards pop every 14 frames from 10; flips every 32 frames from 76."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE MYTH, IN PRACTICE",
+      "headline": [
+        {
+          "text": "Save everything."
+        },
+        {
+          "text": "It’ll learn.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 14,
+      "cards": [
+        {
+          "text": "It remembers what matters",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "It saves what it’s told",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "Old facts stay true",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Stale notes keep being used",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "Wrong notes fix themselves",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "A bad note repeats forever",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        },
+        {
+          "text": "Users know what it kept",
+          "status": "unknown",
+          "tag": "MYTH",
+          "swap": {
+            "text": "Most can’t see or edit it",
+            "tag": "REALITY",
+            "status": "pass"
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 30,
+          "kind": "tick"
+        },
+        {
+          "at": 44,
+          "kind": "tick"
+        },
+        {
+          "at": 58,
+          "kind": "tick"
+        },
+        {
+          "at": 83,
+          "kind": "low"
+        },
+        {
+          "at": 115,
+          "kind": "low"
+        },
+        {
+          "at": 147,
+          "kind": "low"
+        },
+        {
+          "at": 179,
+          "kind": "low"
+        }
+      ],
+      "swapStart": 76,
+      "swapStagger": 32
+    },
+    {
+      "id": "design",
+      "type": "checklist",
+      "durationInFrames": 260,
+      "purpose": "How to design memory on purpose.",
+      "onScreen": "DESIGN IT ON PURPOSE / Decide what it remembers. / List what’s worth saving, and what never is · Show users what it remembered · Let them edit or delete any note · Expire notes that go stale / Memory is a feature you design, not a setting you switch on.",
+      "voiceover": "Design it on purpose: list what’s worth saving, and what never is. Show users what it remembered. Let them edit or delete any note. And expire notes that go stale. Memory is a feature you design, not a setting you switch on.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 200."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "DESIGN IT ON PURPOSE",
+      "headline": [
+        {
+          "text": "Decide what"
+        },
+        {
+          "text": "it remembers.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "List what’s worth saving, and what never is",
+        "Show users what it remembered",
+        "Let them edit or delete any note",
+        "Expire notes that go stale"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "Memory is a feature you design, not a setting you switch on.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 202,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Choose what it keeps. Show the user. / Save this before you add agent memory",
+      "voiceover": "Choose what it keeps. Show the user. Save this before you add agent memory.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Choose what"
+        },
+        {
+          "text": "it keeps."
+        },
+        {
+          "text": "Show the user.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this before you add agent memory",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AGENT MEMORY",
+    "headline": [
+      {
+        "text": "Agent memory"
+      },
+      {
+        "text": "needs design",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Giving an agent memory doesn’t make it learn. It makes it remember: the useful facts, and the wrong ones too.",
+    "body": [
+      "What goes wrong:\n→ It saves whatever it’s told, not what matters\n→ Stale notes keep shaping answers\n→ One bad note repeats in every session\n→ Users can’t see what it kept",
+      "Design it on purpose:\n→ Decide what’s worth saving, and what never is\n→ Show users what it remembered\n→ Let them edit or delete any note\n→ Expire notes that go stale"
+    ],
+    "cta": "Save this before you add agent memory.",
+    "hashtags": [
+      "#AgenticAI",
+      "#AIAgents",
+      "#AIProductManagement",
+      "#AIUX",
+      "#GenAI"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this before you add agent memory"
+  },
+  "claims": [
+    {
+      "text": "Agent memory can store incorrect or outdated information as easily as useful information; teams should define what is saved, make memory visible and editable to users, and expire stale entries.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Memory won’t make your agent smarter",
+      "2/ The myth",
+      "3/ The reality",
+      "4/ Decide what it saves",
+      "5/ Show it, let users edit, expire it",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 8 (Teardown): an assistant’s memory settings page.",
+    "linkedin": "Post: four design decisions to make before you turn on memory for an AI agent."
+  }
+}
