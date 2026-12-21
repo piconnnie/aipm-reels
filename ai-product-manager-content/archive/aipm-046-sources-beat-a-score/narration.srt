@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+“92% sure” doesn’t tell users what to check. Show the sources instead.
+
+2
+00:00:03,130 --> 00:00:08,430
+Illustrative: with only a score badge, one in five users spot the wrong answer. With sources and a check-this note, three in five do. Users verify what they can see.
+
+3
+00:00:08,630 --> 00:00:18,100
+Link each claim to its source. When support is weak, say check this in plain words. Show a percentage only if you’ve tested it’s calibrated. Make checking one click. A number asks for trust; a source lets users check.
+
+4
+00:00:18,300 --> 00:00:23,100
+Show how to check, not how sure. Save this for your next AI UX review.
