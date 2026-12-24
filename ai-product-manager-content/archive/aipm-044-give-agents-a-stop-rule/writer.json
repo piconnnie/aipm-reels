@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t046",
+    "pillar": "C",
+    "pillarName": "C: Agentic AI",
+    "format": "poc-to-production",
+    "research": false
+  },
+  "reelId": "aipm-044-give-agents-a-stop-rule",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

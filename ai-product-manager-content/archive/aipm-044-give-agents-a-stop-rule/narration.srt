@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+What stops your agent at step forty? Demos end. Loops don't.
+
+2
+00:00:03,130 --> 00:00:10,600
+The agent plans, calls a tool, the tool times out, and it retries the same call. Again. Cost grows and the user waits. Nothing told it when to stop.
+
+3
+00:00:10,800 --> 00:00:19,260
+Production needs limits the demo never hit: a step budget per task, a time and cost ceiling, a stop after repeated failed calls, and a handoff to a human, with context. Design what the user sees when it stops.
+
+4
+00:00:19,460 --> 00:00:24,260
+Budget the steps before you ship the agent. Save this for your agent launch review.
