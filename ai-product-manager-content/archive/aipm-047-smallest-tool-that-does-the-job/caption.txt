@@ -1,0 +1,13 @@
+Your agent can do anything its tools and keys allow, including on the run where it gets things wrong.
+
+Design tools for least privilege:
+→ Separate read tools from write tools
+→ Scope each key to this user and this task
+→ Cap amounts and targets in code, not in the prompt
+→ Log every call with its arguments
+
+Instructions in a prompt are requests. Permissions and limits in code are guarantees. Size each tool for its worst possible call.
+
+Send this to whoever wires your tools.
+
+#AgenticAI #AIAgents #AISecurity #AIProductManagement
