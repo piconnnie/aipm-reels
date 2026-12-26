@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+The AI tool launched. The old process stayed. So people did both.
+
+2
+00:00:03,130 --> 00:00:06,600
+What stayed: the manual summary is still required. The old approval form is unchanged. The report is built the old way.
+
+3
+00:00:06,800 --> 00:00:12,930
+Redesign the work: the AI draft becomes the summary of record. Approval happens on the draft itself. The report is fed from AI output.
+
+4
+00:00:13,130 --> 00:00:17,930
+If no step goes away, AI is extra work. Share with whoever runs the rollout.

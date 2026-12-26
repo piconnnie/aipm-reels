@@ -1,0 +1,205 @@
+{
+  "contentId": "aipm-045-remove-a-step-for-each-ai",
+  "version": 1,
+  "generatedAt": "2026-12-20T05:31:24.022Z",
+  "pillar": "D: Enterprise AI",
+  "format": "mistake",
+  "objective": "shares",
+  "targetAudience": "PMs and ops leads running internal AI rollouts",
+  "topic": "Rolling out an AI tool without changing the workflow around it",
+  "coreInsight": "AI adoption stalls when the old process still has to be done in parallel; for each step the AI takes on, remove or merge an old one.",
+  "hookVariants": [
+    {
+      "text": "The AI tool launched. The old process stayed.",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "Your team is doing the work twice.",
+      "angle": "Call-out",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 19
+    },
+    {
+      "text": "AI rollouts fail in the workflow, not the model.",
+      "angle": "Thesis",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "The AI tool launched. The old process stayed.",
+  "selectionRationale": "Highest total (22/25): a concrete before/after story, and the reel flips each surviving step into a redesigned one.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "The AI tool launched. The old process stayed. / So people did both.",
+      "voiceover": "The AI tool launched. The old process stayed. So people did both."
+    },
+    {
+      "scene": "still-there",
+      "onScreen": "WHAT STAYED / Same steps, plus AI. / STILL THERE Manual summary still required · STILL THERE Old approval form unchanged · STILL THERE Report built the old way",
+      "voiceover": "What stayed: the manual summary is still required. The old approval form is unchanged. The report is built the old way."
+    },
+    {
+      "scene": "redesign",
+      "onScreen": "REDESIGN THE WORK / Remove a step for each AI step. / REPLACED AI draft is the record · MERGED Approve on the AI draft itself · REPLACED Report fed from AI output",
+      "voiceover": "Redesign the work: the AI draft becomes the summary of record. Approval happens on the draft itself. The report is fed from AI output."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "If no step goes away, AI is extra work. / Share with whoever runs the rollout",
+      "voiceover": "If no step goes away, AI is extra work. Share with whoever runs the rollout."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "still-there",
+      "type": "cards",
+      "startFrame": 90,
+      "endFrame": 200,
+      "startSec": 3,
+      "endSec": 6.67
+    },
+    {
+      "id": "redesign",
+      "type": "cards",
+      "startFrame": 200,
+      "endFrame": 390,
+      "startSec": 6.67,
+      "endSec": 13
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    }
+  ],
+  "caption": "If the old process still has to be done, the AI tool isn’t saving time. It’s adding a step.\n\nCommon leftovers:\n→ A manual summary that’s still required\n→ The old approval form, unchanged\n→ Reports built the old way\n\nFor each step the AI takes on, remove or merge an old one: make the AI draft the record, approve on the draft, feed the report from it.\n\nShare with whoever runs the rollout.\n\n#EnterpriseAI #AIAdoption #ChangeManagement #AIProductManagement",
+  "hashtags": [
+    "#EnterpriseAI",
+    "#AIAdoption",
+    "#ChangeManagement",
+    "#AIProductManagement"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with whoever runs the rollout"
+  },
+  "coverHeadline": "Remove a step for each AI step",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "AI tool adoption stalls when the previous process still has to be done in parallel; workflows should be redesigned so AI steps replace old ones.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 18,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-045-remove-a-step-for-each-ai-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-045-remove-a-step-for-each-ai.mp4",
+    "cover": "output/covers/aipm-045-remove-a-step-for-each-ai.png",
+    "caption": "output/captions/aipm-045-remove-a-step-for-each-ai.txt",
+    "storyboard": "output/storyboards/aipm-045-remove-a-step-for-each-ai.md",
+    "subtitles": "output/storyboards/aipm-045-remove-a-step-for-each-ai.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-20T05:31:31.231Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-045-remove-a-step-for-each-ai/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ The AI tool launched. The old process stayed",
+      "2/ What stayed",
+      "3/ Replace the manual summary",
+      "4/ Approve on the draft",
+      "5/ Feed the report from AI",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 1 (Mistake): measuring adoption without measuring removed steps.",
+    "linkedin": "Post: three leftover steps that kill AI rollouts, and how to redesign each."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

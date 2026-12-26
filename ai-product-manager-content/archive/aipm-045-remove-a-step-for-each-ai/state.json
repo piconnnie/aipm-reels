@@ -1,0 +1,36 @@
+{
+  "id": "aipm-045-remove-a-step-for-each-ai",
+  "createdAt": "2026-12-20T05:31:31.277Z",
+  "release": {
+    "tag": "reel-aipm-045-remove-a-step-for-each-ai",
+    "video": "aipm-045-remove-a-step-for-each-ai.mp4",
+    "cover": "aipm-045-remove-a-step-for-each-ai.jpg",
+    "contactSheet": "aipm-045-remove-a-step-for-each-ai-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "a6860ffc432a27bf1aaceba625a667ec9bd2d57e66f51a9de63dec4e507a6215",
+    "cover": "f232272985d1d2dd99b54de52a0503b89b8d44c9620fc1da91de6c16a250670b"
+  },
+  "durationSec": 18,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
