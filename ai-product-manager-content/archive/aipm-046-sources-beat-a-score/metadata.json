@@ -1,0 +1,211 @@
+{
+  "contentId": "aipm-046-sources-beat-a-score",
+  "version": 1,
+  "generatedAt": "2026-12-21T06:04:54.484Z",
+  "pillar": "A: AI Product Management",
+  "format": "a-vs-b",
+  "objective": "saves",
+  "targetAudience": "PMs and designers shipping AI answers to users",
+  "topic": "Show users a confidence score or show them the sources?",
+  "coreInsight": "A confidence percentage asks users to trust the answer; sources and a plain 'check this' state let them verify it, so they catch more wrong answers.",
+  "hookVariants": [
+    {
+      "text": "“92% sure” doesn’t tell users what to check.",
+      "angle": "Concrete UI moment",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "Stop putting percentages on AI answers.",
+      "angle": "Instruction",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 19
+    },
+    {
+      "text": "Your confidence badge isn’t helping anyone.",
+      "angle": "Call-out",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "total": 18
+    }
+  ],
+  "selectedHook": "“92% sure” doesn’t tell users what to check.",
+  "selectionRationale": "Highest total (22/25): a specific UI element everyone has seen, and the reel answers what to show instead.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "“92% sure” doesn’t tell users what to check. / Show the sources instead.",
+      "voiceover": "“92% sure” doesn’t tell users what to check. Show the sources instead."
+    },
+    {
+      "scene": "caught",
+      "onScreen": "SAME WRONG ANSWER [ILLUSTRATIVE] / SCORE BADGE ONLY 1 in 5 / SOURCES + “CHECK THIS” 3 in 5 / Users verify what they can see.",
+      "voiceover": "Illustrative: with only a score badge, one in five users spot the wrong answer. With sources and a check-this note, three in five do. Users verify what they can see."
+    },
+    {
+      "scene": "what-to-show",
+      "onScreen": "WHAT TO SHOW / Help users check the answer. / Factual answer? Link each claim to its source · Weak support? Say “check this” in plain words · Show a % only if you’ve tested it’s calibrated · Make checking one click, not a new search / A number asks for trust. A source lets users check.",
+      "voiceover": "Link each claim to its source. When support is weak, say check this in plain words. Show a percentage only if you’ve tested it’s calibrated. Make checking one click. A number asks for trust; a source lets users check."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Show how to check, not how sure. / Save this for your next AI UX review",
+      "voiceover": "Show how to check, not how sure. Save this for your next AI UX review."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "caught",
+      "type": "comparison",
+      "startFrame": 90,
+      "endFrame": 255,
+      "startSec": 3,
+      "endSec": 8.5
+    },
+    {
+      "id": "what-to-show",
+      "type": "checklist",
+      "startFrame": 255,
+      "endFrame": 545,
+      "startSec": 8.5,
+      "endSec": 18.17
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 545,
+      "endFrame": 695,
+      "startSec": 18.17,
+      "endSec": 23.17
+    }
+  ],
+  "caption": "A “92% confident” badge looks helpful, but it doesn’t tell users what to check, and raw model scores often aren’t well calibrated.\n\nWhat helps users judge an AI answer:\n→ Each claim linked to the source it came from\n→ A plain “check this” note when support is weak\n→ A percentage only if you’ve tested that it’s calibrated\n→ Checking that takes one click, not a new search\n\nDesign for verification, not just trust.\n\n(The 1 in 5 vs 3 in 5 in the reel is illustrative, not study data.)\n\nSave this for your next AI UX review.\n\n#AIProductManagement #AIUX #ProductDesign #GenAI #ResponsibleAI",
+  "hashtags": [
+    "#AIProductManagement",
+    "#AIUX",
+    "#ProductDesign",
+    "#GenAI",
+    "#ResponsibleAI"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next AI UX review"
+  },
+  "coverHeadline": "Sources beat a % score",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Showing sources and a plain 'check this' state usually helps users judge AI answers better than an untested confidence percentage.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "1 in 5 users spot a wrong answer with a score badge only vs 3 in 5 with sources and a check-this note.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 23.17,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-046-sources-beat-a-score-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-046-sources-beat-a-score.mp4",
+    "cover": "output/covers/aipm-046-sources-beat-a-score.png",
+    "caption": "output/captions/aipm-046-sources-beat-a-score.txt",
+    "storyboard": "output/storyboards/aipm-046-sources-beat-a-score.md",
+    "subtitles": "output/storyboards/aipm-046-sources-beat-a-score.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-21T06:05:02.375Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-046-sources-beat-a-score/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ “92% sure” doesn’t tell users what to check",
+      "2/ 1 in 5 vs 3 in 5 (illustrative)",
+      "3/ Link claims to sources",
+      "4/ Say “check this” plainly",
+      "5/ Only show calibrated %",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 1 (Mistake): citing sources that don’t actually support the claim.",
+    "linkedin": "Post: why confidence badges rarely help users, and the verification UX to build instead."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

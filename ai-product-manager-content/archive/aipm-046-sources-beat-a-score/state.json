@@ -1,0 +1,36 @@
+{
+  "id": "aipm-046-sources-beat-a-score",
+  "createdAt": "2026-12-21T06:05:02.418Z",
+  "release": {
+    "tag": "reel-aipm-046-sources-beat-a-score",
+    "video": "aipm-046-sources-beat-a-score.mp4",
+    "cover": "aipm-046-sources-beat-a-score.jpg",
+    "contactSheet": "aipm-046-sources-beat-a-score-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "9bc815e998686ece9e6304e5a9daf931288c0f50ca77e8c81438b5fd4af9635c",
+    "cover": "5ec1408fd41470718f9982c2816c88edac46c7ac97c8b33f246e99db539e2386"
+  },
+  "durationSec": 23.17,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 41
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
