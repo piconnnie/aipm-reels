@@ -1,0 +1,303 @@
+{
+  "brief": {
+    "topic": "Long context or RAG: paste it all in the prompt, or retrieve?",
+    "audience": "PMs and engineers designing LLM features over documents",
+    "pillar": "B: GenAI Product Delivery",
+    "objective": "saves",
+    "format": "a-vs-b",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t069",
+    "targetDurationSec": 23,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Long context windows don’t retire retrieval: pasting everything suits a few documents read whole at low volume, while RAG suits large or changing libraries, per-user access rules, citations and per-call cost; test both on your eval set before committing.",
+  "hooks": [
+    {
+      "text": "Put it all in the prompt or retrieve?",
+      "angle": "Decision",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Names the real choice teams face with big context windows."
+    },
+    {
+      "text": "Big context windows didn’t kill RAG.",
+      "angle": "Myth call-out",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Strong, but frames it as a debate rather than a decision."
+    },
+    {
+      "text": "Your prompt is 100k tokens. Every call.",
+      "angle": "Cost image",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "notes": "Leads with an illustrative number before it is labelled."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): a decision teams face now that context windows are large; the reel gives a simple rule for each side.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Put it all in the prompt or retrieve? / Decide by your documents.",
+      "voiceover": "Put it all in the prompt or retrieve? Decide by your documents.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "LONG CONTEXT VS RAG",
+      "lines": [
+        {
+          "text": "Put it all"
+        },
+        {
+          "text": "in the prompt"
+        },
+        {
+          "text": "or retrieve?",
+          "highlight": true
+        }
+      ],
+      "sub": "Decide by your documents.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "type": "comparison",
+      "durationInFrames": 165,
+      "purpose": "Show tokens sent per question under each approach (illustrative).",
+      "onScreen": "TOKENS PER QUESTION [ILLUSTRATIVE] / WHOLE MANUAL IN PROMPT 100k / RETRIEVE TOP 5 PASSAGES 5k / Every call pays for the whole context.",
+      "voiceover": "Illustrative: paste the whole manual and every question sends a hundred thousand tokens. Retrieve the top five passages and it sends five thousand. Every call pays for the whole context.",
+      "storyboard": {
+        "visual": "ILLUSTRATIVE badge; warning bar vs success bar; conclusion.",
+        "animation": "Left at 4, right at 30 with count-up; conclusion at 84."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TOKENS PER QUESTION",
+      "illustrativeLabel": "ILLUSTRATIVE",
+      "left": {
+        "label": "WHOLE MANUAL IN PROMPT",
+        "value": "100k",
+        "ratio": 1,
+        "tone": "warning",
+        "caption": "Tokens sent per question"
+      },
+      "right": {
+        "label": "RETRIEVE TOP 5 PASSAGES",
+        "value": "5k",
+        "ratio": 0.05,
+        "tone": "success",
+        "caption": "Tokens sent per question"
+      },
+      "rightAt": 30,
+      "conclusion": [
+        {
+          "text": "Every call pays for"
+        },
+        {
+          "text": "the whole context.",
+          "highlight": true
+        }
+      ],
+      "conclusionAt": 84,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 10,
+          "kind": "tick"
+        },
+        {
+          "at": 36,
+          "kind": "chime"
+        },
+        {
+          "at": 86,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "type": "checklist",
+      "durationInFrames": 286,
+      "purpose": "Choose long context when… / choose RAG when…",
+      "onScreen": "HOW TO CHOOSE / Few docs: paste. Big library: retrieve. / Long context: a few docs, read whole · Long context: one-off analysis, low volume · RAG: large or changing library · RAG: per-user access or citations needed / Run both on your eval set before you commit.",
+      "voiceover": "Choose long context for a few documents the model should read whole, or a one-off analysis at low volume. Choose RAG for a large or changing library, or when you need per-user access rules or citations. Run both on your eval set before you commit.",
+      "storyboard": {
+        "visual": "4 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 198."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "HOW TO CHOOSE",
+      "headline": [
+        {
+          "text": "Few docs: paste."
+        },
+        {
+          "text": "Big library: retrieve.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Long context: a few docs, read whole",
+        "Long context: one-off analysis, low volume",
+        "RAG: large or changing library",
+        "RAG: per-user access or citations needed"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "Run both on your eval set before you commit.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 200,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Few docs: paste Big library: retrieve. / Save this for your next RAG decision",
+      "voiceover": "Few docs: paste Big library: retrieve. Save this for your next RAG decision.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Few docs: paste"
+        },
+        {
+          "text": "Big library:"
+        },
+        {
+          "text": "retrieve.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next RAG decision",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "LONG CONTEXT VS RAG",
+    "headline": [
+      {
+        "text": "Put it all in"
+      },
+      {
+        "text": "or retrieve?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Large context windows make it tempting to skip retrieval and paste every document into the prompt. Sometimes that’s right. Often it isn’t.",
+    "body": [
+      "Choose long context when:\n→ It’s a few documents the model should read whole\n→ It’s a one-off analysis at low volume\n\nChoose RAG when:\n→ The library is large or changes often\n→ Users may only see some documents, or you need citations",
+      "Every call pays for everything in the prompt. The numbers in the video are illustrative, not a benchmark. Run both setups on your eval set and compare quality, cost and latency before you commit."
+    ],
+    "cta": "Save this for your next RAG decision.",
+    "hashtags": [
+      "#RAG",
+      "#LLM",
+      "#GenAI",
+      "#AIEngineering",
+      "#AIProductManagement"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next RAG decision"
+  },
+  "claims": [
+    {
+      "text": "Long context suits a few documents read whole at low volume; RAG suits large or changing libraries, per-user access rules, citations and lower per-call cost. Both should be tested on an eval set.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "100k vs 5k tokens sent per question for a whole manual in the prompt vs the top five retrieved passages.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Put it all in the prompt or retrieve?",
+      "2/ Tokens per question (illustrative)",
+      "3/ When long context wins",
+      "4/ When RAG wins",
+      "5/ Test both on your eval set",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 4 (Architecture): a hybrid that retrieves whole documents, then reads them in long context.",
+    "linkedin": "Post: a four-line rule for choosing long context or RAG, and how to test both on one eval set."
+  }
+}

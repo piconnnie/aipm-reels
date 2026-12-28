@@ -1,0 +1,270 @@
+{
+  "brief": {
+    "topic": "Give your agent a way to stop and ask a human",
+    "audience": "PMs and engineers building AI agents",
+    "pillar": "C: Agentic AI",
+    "objective": "shares",
+    "format": "architecture",
+    "technicalDepth": "intermediate",
+    "constraints": [],
+    "backlogId": "t068",
+    "targetDurationSec": 17,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "Agents without a defined way to stop will guess when they are unsure or blocked; write stop rules, have the agent hand off a short note (goal, what it tried, what it needs), let a human answer or take over, then resume, and track how often it asks.",
+  "hooks": [
+    {
+      "text": "Your agent needs a way to ask for help.",
+      "angle": "Missing feature",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Plain and readable on frame 0; the reel shows the loop."
+    },
+    {
+      "text": "When your agent is stuck, what does it do?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Strong, but close to a recent agent hook."
+    },
+    {
+      "text": "Agents should know when to quit.",
+      "angle": "Rule",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Quit sounds like failure; the point is to ask."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (23/25): names a design gap most agent builds have, and the diagram shows the escalation loop in one view.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Your agent needs a way to ask for help. / Design the stop, not just the run.",
+      "voiceover": "Your agent needs a way to ask for help. Design the stop, not just the run.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AGENT DESIGN",
+      "lines": [
+        {
+          "text": "Your agent"
+        },
+        {
+          "text": "needs a way"
+        },
+        {
+          "text": "to ask",
+          "highlight": true
+        },
+        {
+          "text": "for help.",
+          "highlight": true
+        }
+      ],
+      "sub": "Design the stop, not just the run.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "type": "diagram",
+      "durationInFrames": 260,
+      "purpose": "Show a stop-and-ask escalation loop for an agent.",
+      "onScreen": "AGENT DESIGN / Stop. Hand off. Ask a human. / Agent step → Stop check → Hand-off note → Human decides → Agent resumes / No stop rule means it guesses instead of asking.",
+      "voiceover": "The agent takes a step. Then a stop check: is it stuck, unsure, or about to do something risky? If so, it writes a short hand-off note: the goal, what it tried, what it needs. A human answers or takes over, and the agent keeps going. No stop rule means it guesses instead of asking.",
+      "storyboard": {
+        "visual": "Vertical pipeline of 5 nodes with flow pulse; amber callout on node 2.",
+        "animation": "Nodes every 18 frames from 20; callout at 140."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "AGENT DESIGN",
+      "headline": [
+        {
+          "text": "Stop. Hand off."
+        },
+        {
+          "text": "Ask a human.",
+          "highlight": true
+        }
+      ],
+      "nodes": [
+        {
+          "label": "Agent step",
+          "detail": "plan and act"
+        },
+        {
+          "label": "Stop check",
+          "detail": "stuck or risky",
+          "tone": "warning"
+        },
+        {
+          "label": "Hand-off note",
+          "detail": "what it needs"
+        },
+        {
+          "label": "Human decides",
+          "detail": "or takes over",
+          "tone": "success"
+        },
+        {
+          "label": "Agent resumes",
+          "detail": "keeps going"
+        }
+      ],
+      "nodeStart": 20,
+      "nodeStagger": 18,
+      "callout": {
+        "nodeIndex": 1,
+        "text": "No stop rule means it guesses instead of asking.",
+        "at": 140
+      },
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 23,
+          "kind": "tick"
+        },
+        {
+          "at": 41,
+          "kind": "tick"
+        },
+        {
+          "at": 59,
+          "kind": "tick"
+        },
+        {
+          "at": 77,
+          "kind": "tick"
+        },
+        {
+          "at": 95,
+          "kind": "tick"
+        },
+        {
+          "at": 142,
+          "kind": "low"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "An agent that asks beats one that guesses. / Send this to your agent team",
+      "voiceover": "An agent that asks beats one that guesses. Send this to your agent team.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "An agent that"
+        },
+        {
+          "text": "asks beats one"
+        },
+        {
+          "text": "that guesses.",
+          "highlight": true
+        }
+      ],
+      "cta": "Send this to your agent team",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AGENT DESIGN",
+    "headline": [
+      {
+        "text": "Let it"
+      },
+      {
+        "text": "ask for help",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Most agent designs cover the happy path. Few say what the agent should do when it’s unsure, blocked or about to take a risky action. Without that, it guesses.",
+    "body": [
+      "Design the stop:\n→ Write stop rules: unsure, blocked, risky\n→ Hand off a short note: the goal, what it tried, what it needs\n→ A human answers or takes over\n→ The agent resumes with the answer",
+      "Track how often it asks. Too often and it’s not saving time; never and your stop rules are probably too loose."
+    ],
+    "cta": "Send this to your agent team.",
+    "hashtags": [
+      "#AIAgents",
+      "#AgenticAI",
+      "#HumanInTheLoop",
+      "#AIProductManagement",
+      "#GenAI"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to your agent team"
+  },
+  "claims": [
+    {
+      "text": "Agents should have explicit stop rules and a hand-off path to a human when unsure, blocked or about to act riskily; tracking how often they escalate shows whether the rules are tuned.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Your agent needs a way to ask for help",
+      "2/ Stop rules: unsure, blocked, risky",
+      "3/ The hand-off note",
+      "4/ Human answers or takes over",
+      "5/ Track how often it asks",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 6 (Build with me): write the hand-off note template your agent fills in when it stops.",
+    "linkedin": "Post: three stop rules and a three-line hand-off note template for AI agents."
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "brief": {
+    "topic": "AI PM interview: “Usage of our AI feature dropped after launch. Why?”",
+    "audience": "Aspiring and junior AI PMs preparing for interviews",
+    "pillar": "E: AI Product Career",
+    "objective": "saves",
+    "format": "interview",
+    "technicalDepth": "beginner",
+    "constraints": [],
+    "backlogId": "t067",
+    "targetDurationSec": 26,
+    "voiceover": false,
+    "research": "not-required"
+  },
+  "coreInsight": "A strong answer to a usage-drop question diagnoses before fixing: who stopped, where in the journey, whether a model, prompt or data change hit quality, what real sessions show, and then one fix tested against one metric.",
+  "hooks": [
+    {
+      "text": "Usage dropped after launch. Why?",
+      "angle": "Interview prompt",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "A question every PM has faced; readable on frame 0."
+    },
+    {
+      "text": "How to answer a metrics-drop question.",
+      "angle": "How-to",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Clear but flat."
+    },
+    {
+      "text": "Don’t answer with a fix.",
+      "angle": "Contrarian rule",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Intriguing but vague without the question."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Highest total (24/25): a real interview and on-the-job question; the reel gives a diagnosis order viewers can say out loud.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "State the idea so it is clear from frame 0.",
+      "onScreen": "Usage dropped after launch. Why? / Diagnose before you fix.",
+      "voiceover": "Usage dropped after launch. Why? Diagnose before you fix.",
+      "storyboard": {
+        "visual": "Display headline with highlighted phrase; slate sub-line.",
+        "animation": "Readable on frame 0; underline sweep at 6; sub rises at 18."
+      },
+      "kicker": "AI PM INTERVIEW",
+      "lines": [
+        {
+          "text": "Usage dropped"
+        },
+        {
+          "text": "after launch."
+        },
+        {
+          "text": "Why?",
+          "highlight": true
+        }
+      ],
+      "sub": "Diagnose before you fix.",
+      "sfx": [
+        {
+          "at": 6,
+          "kind": "impact"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "type": "checklist",
+      "durationInFrames": 328,
+      "purpose": "The structured answer.",
+      "onScreen": "A STRONG ANSWER / Diagnose before you fix. / Who stopped? Split by user and task · Where? Tried once, or quit later? · What changed? Model, prompt, data · Read 20 sessions from people who left · Pick one fix and one metric to test it / Say what you’d check first, and why.",
+      "voiceover": "Diagnose before you fix. Who stopped? Split by user type and task. Where did they stop: after one try, or weeks later? What changed: the model, the prompt, the data? Read twenty sessions from people who left. Then pick one fix and one metric to test it. Say what you’d check first, and why.",
+      "storyboard": {
+        "visual": "5 numbered items; cyan rule box.",
+        "animation": "Items every 42 frames from 24; rule at 240."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "A STRONG ANSWER",
+      "headline": [
+        {
+          "text": "Diagnose"
+        },
+        {
+          "text": "before you fix.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Who stopped? Split by user and task",
+        "Where? Tried once, or quit later?",
+        "What changed? Model, prompt, data",
+        "Read 20 sessions from people who left",
+        "Pick one fix and one metric to test it"
+      ],
+      "itemStart": 24,
+      "itemStagger": 42,
+      "rule": "Say what you’d check first, and why.",
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 27,
+          "kind": "tick"
+        },
+        {
+          "at": 69,
+          "kind": "tick"
+        },
+        {
+          "at": 111,
+          "kind": "tick"
+        },
+        {
+          "at": 153,
+          "kind": "tick"
+        },
+        {
+          "at": 195,
+          "kind": "tick"
+        },
+        {
+          "at": 242,
+          "kind": "chime"
+        }
+      ]
+    },
+    {
+      "id": "signals",
+      "type": "cards",
+      "durationInFrames": 224,
+      "purpose": "What interviewers listen for.",
+      "onScreen": "WHAT THEY LISTEN FOR / What separates a strong answer. / STRONG Segments before guessing · STRONG Checks model or prompt changes · STRONG Reads real sessions · RED FLAG Jumps straight to a fix",
+      "voiceover": "Interviewers listen for segmenting before guessing, checking for a model or prompt change, and reading real sessions. The red flag: jumping straight to a fix.",
+      "storyboard": {
+        "visual": "Kicker + headline; 4 tagged cards.",
+        "animation": "Cards pop every 26 frames from 10."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHAT THEY LISTEN FOR",
+      "headline": [
+        {
+          "text": "What separates"
+        },
+        {
+          "text": "a strong answer.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 10,
+      "popStagger": 26,
+      "cards": [
+        {
+          "text": "Segments before guessing",
+          "status": "pass",
+          "tag": "STRONG"
+        },
+        {
+          "text": "Checks model or prompt changes",
+          "status": "pass",
+          "tag": "STRONG"
+        },
+        {
+          "text": "Reads real sessions",
+          "status": "pass",
+          "tag": "STRONG"
+        },
+        {
+          "text": "Jumps straight to a fix",
+          "status": "warn",
+          "tag": "RED FLAG"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 16,
+          "kind": "tick"
+        },
+        {
+          "at": 42,
+          "kind": "tick"
+        },
+        {
+          "at": 68,
+          "kind": "tick"
+        },
+        {
+          "at": 94,
+          "kind": "tick"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "Memorable rule + one CTA.",
+      "onScreen": "Who left? What changed? Then fix. / Save this for your AI PM interview",
+      "voiceover": "Who left? What changed? Then fix. Save this for your AI PM interview.",
+      "storyboard": {
+        "visual": "Takeaway lines, last highlighted; CTA pill; end card.",
+        "animation": "Lines rise; CTA at 40; end card at 70."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Who left?"
+        },
+        {
+          "text": "What changed?"
+        },
+        {
+          "text": "Then fix.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your AI PM interview",
+      "ctaAt": 40,
+      "endCardAt": 70,
+      "sfx": [
+        {
+          "at": 0,
+          "kind": "whoosh"
+        },
+        {
+          "at": 72,
+          "kind": "chime"
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "kicker": "AI PM INTERVIEW",
+    "headline": [
+      {
+        "text": "Usage dropped."
+      },
+      {
+        "text": "Why?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "“Usage of our AI feature dropped after launch. What do you do?” The interviewer wants a diagnosis, not a feature idea.",
+    "body": [
+      "Walk through it in order:\n→ Who stopped? Split by user type and task\n→ Where? After one try, or weeks later?\n→ What changed? Model version, prompt, data\n→ Read 20 sessions from people who left\n→ Pick one fix and one metric to test it",
+      "Say what you’d check first and why. Red flag: jumping straight to “add more features” before you know who left."
+    ],
+    "cta": "Save this for your AI PM interview.",
+    "hashtags": [
+      "#AIPM",
+      "#PMInterview",
+      "#ProductManagerInterview",
+      "#AIProductManagement",
+      "#CareerInAI"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your AI PM interview"
+  },
+  "claims": [
+    {
+      "text": "A strong answer to a usage-drop interview question segments users, locates the drop in the journey, checks for model, prompt or data changes, reads real sessions and proposes one fix with one metric.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [
+      "1/ Usage dropped after launch. Why?",
+      "2/ Who stopped?",
+      "3/ Where in the journey?",
+      "4/ What changed: model, prompt, data",
+      "5/ Read 20 sessions, then one fix + one metric",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 1 (The Mistake): shipping a fix before you know who stopped using the feature.",
+    "linkedin": "Post: a five-step diagnosis order for “our AI feature’s usage dropped” questions, with the red flag interviewers watch for."
+  }
+}
