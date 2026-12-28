@@ -1,0 +1,211 @@
+{
+  "contentId": "aipm-049-log-7-fields-per-llm-call",
+  "version": 1,
+  "generatedAt": "2026-12-28T07:15:02.642Z",
+  "pillar": "B: GenAI Product Delivery",
+  "format": "build-with-me",
+  "objective": "saves",
+  "targetAudience": "PMs and engineers running LLM features in production",
+  "topic": "Log one LLM call so you can debug it next month",
+  "coreInsight": "To explain or reproduce a bad AI answer you need the prompt version, model, input, retrieved documents, exact output, latency/tokens and the user's next action logged for every call.",
+  "hookVariants": [
+    {
+      "text": "You can’t fix an answer you didn’t log.",
+      "angle": "Rule",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "A user says the AI was wrong. Now what?",
+      "angle": "Scenario",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "Seven fields every LLM call should log.",
+      "angle": "List promise",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "You can’t fix an answer you didn’t log.",
+  "selectionRationale": "Highest total (22/25): a crisp rule that the log template and the illustrative comparison then make concrete.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "You can’t fix an answer you didn’t log. / Log these 7 fields per call.",
+      "voiceover": "You can’t fix an answer you didn’t log. Log these seven fields per call."
+    },
+    {
+      "scene": "log",
+      "onScreen": "ONE CALL, LOGGED / Seven fields, every call. / prompt_version: v14 · model: small-v2 · input: user msg + context · retrieved: doc_118, doc_402 · output: exactly what was shown · latency 2.1 s · 3.1k tokens · user_next: edited, then copied",
+      "voiceover": "Seven fields, every call: prompt version, model, the input, which documents were retrieved, the exact output, latency and tokens, and what the user did next. Example values only."
+    },
+    {
+      "scene": "debug",
+      "onScreen": "SAME BAD ANSWER [ILLUSTRATIVE] / NO CALL LOG ~2 days / WITH CALL LOG ~20 min / Log it before you need it.",
+      "voiceover": "Illustrative: about two days to find the cause without a call log, about twenty minutes with one. The wrong document was retrieved. Log it before you need it."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Log the call before the complaint. / Send this to whoever owns your logs",
+      "voiceover": "Log the call before the complaint. Send this to whoever owns your logs."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "log",
+      "type": "terminal",
+      "startFrame": 90,
+      "endFrame": 360,
+      "startSec": 3,
+      "endSec": 12
+    },
+    {
+      "id": "debug",
+      "type": "comparison",
+      "startFrame": 360,
+      "endFrame": 525,
+      "startSec": 12,
+      "endSec": 17.5
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 525,
+      "endFrame": 675,
+      "startSec": 17.5,
+      "endSec": 22.5
+    }
+  ],
+  "caption": "When a user reports a bad answer, you need to see exactly what the model saw and said. Without a log, you’re guessing.\n\nLog these for every call:\n→ Prompt version\n→ Model\n→ Input: the user message and context sent\n→ Retrieved document IDs\n→ The exact output shown\n→ Latency and tokens\n→ What the user did next (edited, copied, retried, left)\n\nHandle user inputs with care: redact sensitive data and set a retention limit.\n\n(Log values in the reel are made up; 2 days vs 20 minutes is illustrative.)\n\nSend this to whoever owns your logs.\n\n#GenAI #LLMOps #AIEngineering #AIProductManagement #Observability",
+  "hashtags": [
+    "#GenAI",
+    "#LLMOps",
+    "#AIEngineering",
+    "#AIProductManagement",
+    "#Observability"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to whoever owns your logs"
+  },
+  "coverHeadline": "Log 7 fields per LLM call",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Logging prompt version, model, input, retrieved documents, exact output, latency/tokens and the user's next action per LLM call makes bad answers reproducible and explainable.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "About 2 days to find the cause of a bad answer without a call log vs about 20 minutes with one.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 22.5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-049-log-7-fields-per-llm-call-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-049-log-7-fields-per-llm-call.mp4",
+    "cover": "output/covers/aipm-049-log-7-fields-per-llm-call.png",
+    "caption": "output/captions/aipm-049-log-7-fields-per-llm-call.txt",
+    "storyboard": "output/storyboards/aipm-049-log-7-fields-per-llm-call.md",
+    "subtitles": "output/storyboards/aipm-049-log-7-fields-per-llm-call.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-28T07:15:10.813Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-049-log-7-fields-per-llm-call/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ You can’t fix an answer you didn’t log",
+      "2/ The seven fields",
+      "3/ Why retrieved doc IDs matter",
+      "4/ What the user did next",
+      "5/ ~2 days vs ~20 min (illustrative)",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 7 (Teardown): one bad answer, traced through its call log.",
+    "linkedin": "Post: a minimal LLM call log schema, plus privacy and retention notes."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
