@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+You can’t fix an answer you didn’t log. Log these seven fields per call.
+
+2
+00:00:03,130 --> 00:00:11,930
+Seven fields, every call: prompt version, model, the input, which documents were retrieved, the exact output, latency and tokens, and what the user did next. Example values only.
+
+3
+00:00:12,130 --> 00:00:17,430
+Illustrative: about two days to find the cause without a call log, about twenty minutes with one. The wrong document was retrieved. Log it before you need it.
+
+4
+00:00:17,630 --> 00:00:22,430
+Log the call before the complaint. Send this to whoever owns your logs.

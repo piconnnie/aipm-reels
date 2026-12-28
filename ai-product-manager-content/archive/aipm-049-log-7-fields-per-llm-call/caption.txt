@@ -1,0 +1,18 @@
+When a user reports a bad answer, you need to see exactly what the model saw and said. Without a log, you’re guessing.
+
+Log these for every call:
+→ Prompt version
+→ Model
+→ Input: the user message and context sent
+→ Retrieved document IDs
+→ The exact output shown
+→ Latency and tokens
+→ What the user did next (edited, copied, retried, left)
+
+Handle user inputs with care: redact sensitive data and set a retention limit.
+
+(Log values in the reel are made up; 2 days vs 20 minutes is illustrative.)
+
+Send this to whoever owns your logs.
+
+#GenAI #LLMOps #AIEngineering #AIProductManagement #Observability

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t048",
+    "pillar": "B",
+    "pillarName": "B: GenAI Product Delivery",
+    "format": "build-with-me",
+    "research": false
+  },
+  "reelId": "aipm-049-log-7-fields-per-llm-call",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

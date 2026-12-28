@@ -1,0 +1,36 @@
+{
+  "id": "aipm-049-log-7-fields-per-llm-call",
+  "createdAt": "2026-12-28T07:15:10.858Z",
+  "release": {
+    "tag": "reel-aipm-049-log-7-fields-per-llm-call",
+    "video": "aipm-049-log-7-fields-per-llm-call.mp4",
+    "cover": "aipm-049-log-7-fields-per-llm-call.jpg",
+    "contactSheet": "aipm-049-log-7-fields-per-llm-call-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "56c303e8c703d1e01bcca268225dd5b0be562509499c90eef779ad540c4e3556",
+    "cover": "570fa47a2833d0047da7d9356797bc93b4e86970ade5fc858076ee666189180e"
+  },
+  "durationSec": 22.5,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 41
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
