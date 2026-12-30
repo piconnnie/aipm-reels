@@ -1,0 +1,205 @@
+{
+  "contentId": "aipm-047-smallest-tool-that-does-the-job",
+  "version": 1,
+  "generatedAt": "2026-12-25T06:47:16.717Z",
+  "pillar": "C: Agentic AI",
+  "format": "architecture",
+  "objective": "shares",
+  "targetAudience": "PMs and engineers designing tools for AI agents",
+  "topic": "Give your agent the smallest tools that do the job",
+  "coreInsight": "Agents will sometimes make the wrong call, so design each tool with the least privilege it needs: split read from write, scope credentials, and enforce caps in code so a wrong call can only do small damage.",
+  "hookVariants": [
+    {
+      "text": "Why does your agent have admin keys?",
+      "angle": "Pointed question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 23
+    },
+    {
+      "text": "Your agent can do anything its tools can.",
+      "angle": "Thesis",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "One bad tool call shouldn’t cost you much.",
+      "angle": "Outcome",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Why does your agent have admin keys?",
+  "selectionRationale": "Highest total (23/25): a specific, slightly uncomfortable question, and the reel shows where the limits should live instead.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Why does your agent have admin keys? / Smaller tools, smaller mistakes.",
+      "voiceover": "Why does your agent have admin keys? Smaller tools, smaller mistakes."
+    },
+    {
+      "scene": "flow",
+      "onScreen": "TOOL PERMISSIONS / Where the limits live. / Agent asks → Read or write? → Scoped key → Limit check → Runs or escalates / Caps on amount and target live in code, not in the prompt.",
+      "voiceover": "The agent asks for a tool call. Is it a read or a write? Use a key scoped to this user only. Your code checks the limits. Then it runs, or goes to a human."
+    },
+    {
+      "scene": "shrink",
+      "onScreen": "SHRINK EACH TOOL / A wrong call does small damage. / Separate read tools from write tools · Scope each key to this user and this task · Cap amounts and targets in code · Log every call with its arguments / A prompt asks nicely. A permission enforces.",
+      "voiceover": "Separate read tools from write tools. Scope each key to this user and this task. Cap amounts and targets in code. Log every call with its arguments. A prompt asks nicely; a permission enforces."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Size each tool for its worst call. / Send this to whoever wires your tools",
+      "voiceover": "Size each tool for its worst call. Send this to whoever wires your tools."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "flow",
+      "type": "diagram",
+      "startFrame": 90,
+      "endFrame": 320,
+      "startSec": 3,
+      "endSec": 10.67
+    },
+    {
+      "id": "shrink",
+      "type": "checklist",
+      "startFrame": 320,
+      "endFrame": 580,
+      "startSec": 10.67,
+      "endSec": 19.33
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 580,
+      "endFrame": 730,
+      "startSec": 19.33,
+      "endSec": 24.33
+    }
+  ],
+  "caption": "Your agent can do anything its tools and keys allow, including on the run where it gets things wrong.\n\nDesign tools for least privilege:\n→ Separate read tools from write tools\n→ Scope each key to this user and this task\n→ Cap amounts and targets in code, not in the prompt\n→ Log every call with its arguments\n\nInstructions in a prompt are requests. Permissions and limits in code are guarantees. Size each tool for its worst possible call.\n\nSend this to whoever wires your tools.\n\n#AgenticAI #AIAgents #AISecurity #AIProductManagement",
+  "hashtags": [
+    "#AgenticAI",
+    "#AIAgents",
+    "#AISecurity",
+    "#AIProductManagement"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to whoever wires your tools"
+  },
+  "coverHeadline": "Smallest tool that does the job",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Agent tools should follow least privilege: separate read and write tools, task-scoped credentials, and limits enforced in code rather than in prompts.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 24.33,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-047-smallest-tool-that-does-the-job-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-047-smallest-tool-that-does-the-job.mp4",
+    "cover": "output/covers/aipm-047-smallest-tool-that-does-the-job.png",
+    "caption": "output/captions/aipm-047-smallest-tool-that-does-the-job.txt",
+    "storyboard": "output/storyboards/aipm-047-smallest-tool-that-does-the-job.md",
+    "subtitles": "output/storyboards/aipm-047-smallest-tool-that-does-the-job.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-25T06:47:24.279Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-047-smallest-tool-that-does-the-job/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Why does your agent have admin keys?",
+      "2/ Where the limits live",
+      "3/ Split read from write",
+      "4/ Scope the key",
+      "5/ Caps in code, not the prompt",
+      "6/ Share CTA"
+    ],
+    "followUpReel": "Format 7 (Teardown): one agent tool list, rewritten for least privilege.",
+    "linkedin": "Post: a least-privilege checklist for agent tools, with a refund-tool example."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

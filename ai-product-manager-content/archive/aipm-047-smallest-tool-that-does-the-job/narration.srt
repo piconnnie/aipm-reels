@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Why does your agent have admin keys? Smaller tools, smaller mistakes.
+
+2
+00:00:03,130 --> 00:00:10,600
+The agent asks for a tool call. Is it a read or a write? Use a key scoped to this user only. Your code checks the limits. Then it runs, or goes to a human.
+
+3
+00:00:10,800 --> 00:00:19,260
+Separate read tools from write tools. Scope each key to this user and this task. Cap amounts and targets in code. Log every call with its arguments. A prompt asks nicely; a permission enforces.
+
+4
+00:00:19,460 --> 00:00:24,260
+Size each tool for its worst call. Send this to whoever wires your tools.

@@ -1,0 +1,36 @@
+{
+  "id": "aipm-047-smallest-tool-that-does-the-job",
+  "createdAt": "2026-12-25T06:47:24.323Z",
+  "release": {
+    "tag": "reel-aipm-047-smallest-tool-that-does-the-job",
+    "video": "aipm-047-smallest-tool-that-does-the-job.mp4",
+    "cover": "aipm-047-smallest-tool-that-does-the-job.jpg",
+    "contactSheet": "aipm-047-smallest-tool-that-does-the-job-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "84062dcea6db12299a1b0bdf8732b1455287fde91095705f0b95a1f53143331f",
+    "cover": "39ae15b6ec0cc59febeae5273c1edf70854d1dc5c229598bb6e9d2820384d5b3"
+  },
+  "durationSec": 24.33,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
