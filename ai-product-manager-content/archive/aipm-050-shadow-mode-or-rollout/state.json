@@ -1,0 +1,36 @@
+{
+  "id": "aipm-050-shadow-mode-or-rollout",
+  "createdAt": "2026-12-31T07:06:20.184Z",
+  "release": {
+    "tag": "reel-aipm-050-shadow-mode-or-rollout",
+    "video": "aipm-050-shadow-mode-or-rollout.mp4",
+    "cover": "aipm-050-shadow-mode-or-rollout.jpg",
+    "contactSheet": "aipm-050-shadow-mode-or-rollout-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "631cbd32dec883d48c62886a85b442be4a75c6a00ff70808622a705f66973411",
+    "cover": "b581019c5faa2a5dbfba770c633e0479412299ebc3a571db8702a4ac5cafe0cb"
+  },
+  "durationSec": 26.67,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

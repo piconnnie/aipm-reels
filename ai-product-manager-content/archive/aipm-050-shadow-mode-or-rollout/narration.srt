@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Your AI can run live before anyone sees it. Shadow mode versus a small rollout.
+
+2
+00:00:03,130 --> 00:00:12,930
+In shadow mode the AI runs on real inputs, users never see the output, and you compare it with what humans did. A small rollout shows a few users, so you learn how people use it. Shadow still costs inference, and neither replaces an eval set.
+
+3
+00:00:13,130 --> 00:00:21,600
+Pick shadow when one wrong answer is costly, or when humans already do the task so you can compare. Pick a small rollout when you need real usage signal and mistakes are easy to undo. Often it’s both: shadow first, then a few users.
+
+4
+00:00:21,800 --> 00:00:26,600
+Learn accuracy in the dark, then usage. Save this for your next AI launch plan.
