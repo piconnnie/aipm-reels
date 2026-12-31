@@ -1,0 +1,18 @@
+Before real users see your AI feature, you can run it on real inputs with the output hidden, and compare it with what your team actually did. That’s shadow mode.
+
+Shadow mode tells you: how accurate it is on real traffic, with zero user risk.
+A small rollout tells you: how people actually use it, and what they do when it’s wrong.
+
+Choose shadow when:
+→ One wrong answer is costly
+→ Humans already do the task, so you have a baseline
+
+Choose a small rollout when:
+→ You need real usage signal
+→ Mistakes are easy to undo
+
+Often the answer is both: shadow first, then a few users. Shadow mode still costs inference, and neither replaces an eval set.
+
+Save this for your next AI launch plan.
+
+#AIProductManagement #ProductLaunch #GenAI #ProductManagement #AIPM

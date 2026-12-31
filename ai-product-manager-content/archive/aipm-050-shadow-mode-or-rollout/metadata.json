@@ -1,0 +1,206 @@
+{
+  "contentId": "aipm-050-shadow-mode-or-rollout",
+  "version": 1,
+  "generatedAt": "2026-12-31T07:06:12.304Z",
+  "pillar": "A: AI Product Management",
+  "format": "a-vs-b",
+  "objective": "saves",
+  "targetAudience": "PMs planning the launch of an AI feature",
+  "topic": "Shadow mode or a small rollout: how to launch an AI feature",
+  "coreInsight": "Shadow mode measures how accurate the AI is on real inputs without anyone seeing it, while a small rollout shows how people use it, so pick the launch step by what you need to learn next.",
+  "hookVariants": [
+    {
+      "text": "Your AI can run live before anyone sees it.",
+      "angle": "Counter-intuitive fact",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 23
+    },
+    {
+      "text": "Don’t launch your AI feature to 5% first.",
+      "angle": "Contrarian instruction",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "total": 18
+    },
+    {
+      "text": "Shadow mode vs canary: which first?",
+      "angle": "Jargon comparison",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "total": 18
+    }
+  ],
+  "selectedHook": "Your AI can run live before anyone sees it.",
+  "selectionRationale": "Highest total (23/25): names a launch option many PMs haven’t used, and the reel says exactly when to pick it.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Your AI can run live before anyone sees it. / Shadow mode vs a small rollout.",
+      "voiceover": "Your AI can run live before anyone sees it. Shadow mode versus a small rollout."
+    },
+    {
+      "scene": "compare",
+      "onScreen": "SIDE BY SIDE / What each one shows you. / QUESTION → SHADOW → SMALL ROLLOUT / Do users see the output? → No → Yes, a few · Accuracy vs humans? → Yes, real inputs → Only if labelled · How people use it? → No → Yes / Shadow still costs inference · Neither replaces an eval set",
+      "voiceover": "In shadow mode the AI runs on real inputs, users never see the output, and you compare it with what humans did. A small rollout shows a few users, so you learn how people use it. Shadow still costs inference, and neither replaces an eval set."
+    },
+    {
+      "scene": "choose",
+      "onScreen": "HOW TO CHOOSE / Pick by what you must learn. / Shadow: one wrong answer is costly · Shadow: humans already do this task · Rollout: you need real usage signal · Rollout: mistakes are easy to undo / Often both: shadow first, then a few users.",
+      "voiceover": "Pick shadow when one wrong answer is costly, or when humans already do the task so you can compare. Pick a small rollout when you need real usage signal and mistakes are easy to undo. Often it’s both: shadow first, then a few users."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Learn accuracy in the dark, then usage. / Save this for your next AI launch plan",
+      "voiceover": "Learn accuracy in the dark, then usage. Save this for your next AI launch plan."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "compare",
+      "type": "table",
+      "startFrame": 90,
+      "endFrame": 390,
+      "startSec": 3,
+      "endSec": 13
+    },
+    {
+      "id": "choose",
+      "type": "checklist",
+      "startFrame": 390,
+      "endFrame": 650,
+      "startSec": 13,
+      "endSec": 21.67
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 650,
+      "endFrame": 800,
+      "startSec": 21.67,
+      "endSec": 26.67
+    }
+  ],
+  "caption": "Before real users see your AI feature, you can run it on real inputs with the output hidden, and compare it with what your team actually did. That’s shadow mode.\n\nShadow mode tells you: how accurate it is on real traffic, with zero user risk.\nA small rollout tells you: how people actually use it, and what they do when it’s wrong.\n\nChoose shadow when:\n→ One wrong answer is costly\n→ Humans already do the task, so you have a baseline\n\nChoose a small rollout when:\n→ You need real usage signal\n→ Mistakes are easy to undo\n\nOften the answer is both: shadow first, then a few users. Shadow mode still costs inference, and neither replaces an eval set.\n\nSave this for your next AI launch plan.\n\n#AIProductManagement #ProductLaunch #GenAI #ProductManagement #AIPM",
+  "hashtags": [
+    "#AIProductManagement",
+    "#ProductLaunch",
+    "#GenAI",
+    "#ProductManagement",
+    "#AIPM"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next AI launch plan"
+  },
+  "coverHeadline": "Shadow mode or rollout?",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "Shadow mode (running the AI on real inputs with hidden output and comparing it with human decisions) measures accuracy without user risk, while a small rollout reveals real usage; teams often use shadow mode first when errors are costly.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 26.67,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-050-shadow-mode-or-rollout-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-050-shadow-mode-or-rollout.mp4",
+    "cover": "output/covers/aipm-050-shadow-mode-or-rollout.png",
+    "caption": "output/captions/aipm-050-shadow-mode-or-rollout.txt",
+    "storyboard": "output/storyboards/aipm-050-shadow-mode-or-rollout.md",
+    "subtitles": "output/storyboards/aipm-050-shadow-mode-or-rollout.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-31T07:06:20.138Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-050-shadow-mode-or-rollout/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Your AI can run live before anyone sees it",
+      "2/ Shadow vs small rollout, side by side",
+      "3/ Shadow: costly errors, human baseline",
+      "4/ Rollout: usage signal, undoable mistakes",
+      "5/ Often both, in that order",
+      "6/ Save CTA"
+    ],
+    "followUpReel": "Format 9 (Build with me): set up a shadow-mode comparison sheet: AI output vs human decision, by case.",
+    "linkedin": "Post: shadow mode as an underused launch step for AI features, and how to pick it vs a small rollout."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
