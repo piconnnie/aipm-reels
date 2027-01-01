@@ -1,0 +1,36 @@
+{
+  "id": "aipm-048-a-weekend-ai-pm-portfolio",
+  "createdAt": "2026-12-27T06:20:35.938Z",
+  "release": {
+    "tag": "reel-aipm-048-a-weekend-ai-pm-portfolio",
+    "video": "aipm-048-a-weekend-ai-pm-portfolio.mp4",
+    "cover": "aipm-048-a-weekend-ai-pm-portfolio.jpg",
+    "contactSheet": "aipm-048-a-weekend-ai-pm-portfolio-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "4806749420e9d7e0546f5455615623176038f3c078b9816b3936b747c8613248",
+    "cover": "c9ab4539cf16fe81f4ea6f09a2b692b19909daa68f7aab78939e942b6b2a80e4"
+  },
+  "durationSec": 21.67,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 41
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

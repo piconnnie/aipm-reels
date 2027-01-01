@@ -1,0 +1,212 @@
+{
+  "contentId": "aipm-048-a-weekend-ai-pm-portfolio",
+  "version": 1,
+  "generatedAt": "2026-12-27T06:20:28.709Z",
+  "pillar": "E: AI Product Career",
+  "format": "framework",
+  "objective": "saves",
+  "targetAudience": "Aspiring and early-career AI PMs",
+  "topic": "A portfolio project that proves AI PM skill in one weekend",
+  "coreInsight": "A small project that defines a task, builds a 30-case eval set, compares two approaches and ends in a written decision shows AI PM judgment better than a polished demo.",
+  "hookVariants": [
+    {
+      "text": "Prove AI PM skill in one weekend.",
+      "angle": "Promise",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 22
+    },
+    {
+      "text": "Your AI side project needs a memo, not a demo.",
+      "angle": "Contrarian",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "total": 20
+    },
+    {
+      "text": "Thirty test cases beat a slick prototype.",
+      "angle": "Thesis",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Prove AI PM skill in one weekend.",
+  "selectionRationale": "Highest total (22/25): a concrete, achievable promise that the four steps and example keep.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Prove AI PM skill in one weekend. / With a memo, not a demo.",
+      "voiceover": "Prove AI PM skill in one weekend. With a memo, not a demo."
+    },
+    {
+      "scene": "steps",
+      "onScreen": "WEEKEND PROJECT / Four steps, one memo. / Pick one narrow task you know well · Write 30 test cases with pass rules · Run two approaches on all 30 · Write a one-page memo: what you’d ship and why / The memo shows your judgment. That’s the portfolio.",
+      "voiceover": "Pick one narrow task you know well. Write thirty test cases with pass rules. Run two approaches on all thirty. Write a one-page memo on what you’d ship and why. The memo shows your judgment; that’s the portfolio."
+    },
+    {
+      "scene": "example",
+      "onScreen": "EXAMPLE · ILLUSTRATIVE / Small task, clear call. / TASK Sort support emails by urgency · RESULT A A: prompt only → 21 of 30 · RESULT B B: with examples → 26 of 30 · DECISION Ship B. Misses go to a human",
+      "voiceover": "Illustrative example. Task: sort support emails by urgency. Prompt only passes twenty-one of thirty; with examples, twenty-six. Decision: ship B, and send misses to a human."
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Show how you decide, not what you built. / Save this for your next free weekend",
+      "voiceover": "Show how you decide, not what you built. Save this for your next free weekend."
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "steps",
+      "type": "checklist",
+      "startFrame": 90,
+      "endFrame": 350,
+      "startSec": 3,
+      "endSec": 11.67
+    },
+    {
+      "id": "example",
+      "type": "cards",
+      "startFrame": 350,
+      "endFrame": 500,
+      "startSec": 11.67,
+      "endSec": 16.67
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 500,
+      "endFrame": 650,
+      "startSec": 16.67,
+      "endSec": 21.67
+    }
+  ],
+  "caption": "A slick demo shows you can use a tool. A small eval and a written decision show you can do the job.\n\nThe weekend project:\n→ Pick one narrow task you know well\n→ Write 30 test cases with clear pass rules\n→ Run two approaches on all 30\n→ Write a one-page memo: what you’d ship, the risks, and why\n\nIllustrative example: sorting support emails by urgency. Prompt only: 21 of 30. With examples: 26 of 30. Ship the second, route misses to a human.\n\nLink the test cases and the memo, not just a screenshot.\n\nSave this for your next free weekend.\n\n#AIProductManager #ProductManagement #CareerGrowth #AIPM #Portfolio",
+  "hashtags": [
+    "#AIProductManager",
+    "#ProductManagement",
+    "#CareerGrowth",
+    "#AIPM",
+    "#Portfolio"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next free weekend"
+  },
+  "coverHeadline": "A weekend AI PM portfolio",
+  "sources": [],
+  "sourcesNote": "No time-sensitive or third-party factual claims; practitioner opinion and labelled illustrative numbers only.",
+  "claims": [
+    {
+      "text": "A small project with a defined task, an eval set, a comparison of two approaches and a written decision demonstrates AI PM judgment better than a demo alone.",
+      "kind": "practitioner-opinion",
+      "sources": []
+    },
+    {
+      "text": "Prompt only 21 of 30 vs with examples 26 of 30 on an email-urgency task.",
+      "kind": "illustrative",
+      "sources": []
+    }
+  ],
+  "estimatedDurationSec": 21.67,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/aipm-048-a-weekend-ai-pm-portfolio-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/aipm-048-a-weekend-ai-pm-portfolio.mp4",
+    "cover": "output/covers/aipm-048-a-weekend-ai-pm-portfolio.png",
+    "caption": "output/captions/aipm-048-a-weekend-ai-pm-portfolio.txt",
+    "storyboard": "output/storyboards/aipm-048-a-weekend-ai-pm-portfolio.md",
+    "subtitles": "output/storyboards/aipm-048-a-weekend-ai-pm-portfolio.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-27T06:20:35.901Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/aipm-048-a-weekend-ai-pm-portfolio/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions).",
+        "Listen to the final audio on headphones and a phone speaker (mix, no harshness).",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [
+      "1/ Prove AI PM skill in one weekend",
+      "2/ Pick a narrow task",
+      "3/ 30 test cases",
+      "4/ Compare two approaches",
+      "5/ Write the memo",
+      "6/ Example (illustrative)",
+      "7/ Save CTA"
+    ],
+    "followUpReel": "Format 6 (Interview): walking an interviewer through your weekend eval project.",
+    "linkedin": "Post: a weekend AI PM portfolio template, with a memo outline."
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

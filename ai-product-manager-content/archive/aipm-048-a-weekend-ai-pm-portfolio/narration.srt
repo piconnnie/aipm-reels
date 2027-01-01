@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Prove AI PM skill in one weekend. With a memo, not a demo.
+
+2
+00:00:03,130 --> 00:00:11,600
+Pick one narrow task you know well. Write thirty test cases with pass rules. Run two approaches on all thirty. Write a one-page memo on what you’d ship and why. The memo shows your judgment; that’s the portfolio.
+
+3
+00:00:11,800 --> 00:00:16,600
+Illustrative example. Task: sort support emails by urgency. Prompt only passes twenty-one of thirty; with examples, twenty-six. Decision: ship B, and send misses to a human.
+
+4
+00:00:16,800 --> 00:00:21,600
+Show how you decide, not what you built. Save this for your next free weekend.

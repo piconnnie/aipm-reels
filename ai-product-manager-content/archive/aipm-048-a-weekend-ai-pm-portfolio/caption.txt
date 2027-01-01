@@ -1,0 +1,15 @@
+A slick demo shows you can use a tool. A small eval and a written decision show you can do the job.
+
+The weekend project:
+→ Pick one narrow task you know well
+→ Write 30 test cases with clear pass rules
+→ Run two approaches on all 30
+→ Write a one-page memo: what you’d ship, the risks, and why
+
+Illustrative example: sorting support emails by urgency. Prompt only: 21 of 30. With examples: 26 of 30. Ship the second, route misses to a human.
+
+Link the test cases and the memo, not just a screenshot.
+
+Save this for your next free weekend.
+
+#AIProductManager #ProductManagement #CareerGrowth #AIPM #Portfolio

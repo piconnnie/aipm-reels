@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-27",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t037",
+    "pillar": "E",
+    "pillarName": "E: AI Product Career",
+    "format": "framework",
+    "research": false
+  },
+  "reelId": "aipm-048-a-weekend-ai-pm-portfolio",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
