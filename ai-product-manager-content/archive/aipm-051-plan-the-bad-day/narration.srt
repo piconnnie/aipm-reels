@@ -1,0 +1,15 @@
+1
+00:00:00,130 --> 00:00:02,930
+Your model API will go down. Then what? The demo never planned for it.
+
+2
+00:00:03,130 --> 00:00:10,600
+The user asks. The primary model is slow or down. Retry once, then stop. Switch to a smaller fallback model, and tell the user the answer may be limited. Run your eval set on the fallback too.
+
+3
+00:00:10,800 --> 00:00:19,260
+Decide before launch, not during the outage: a timeout users can live with, one retry then stop, a fallback you’ve evaluated, and a plain message when everything fails. Practise the outage before it’s real.
+
+4
+00:00:19,460 --> 00:00:24,260
+Every AI feature needs a bad-day mode. Save this for your launch checklist.
