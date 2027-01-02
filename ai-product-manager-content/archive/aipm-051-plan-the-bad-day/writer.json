@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t051",
+    "pillar": "B",
+    "pillarName": "B: GenAI Product Delivery",
+    "format": "poc-to-production",
+    "research": false
+  },
+  "reelId": "aipm-051-plan-the-bad-day",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

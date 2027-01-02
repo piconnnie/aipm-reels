@@ -1,0 +1,13 @@
+Your demo assumed the model API always answers, and answers fast. In production it will sometimes be slow, rate-limited or down.
+
+Design the bad-day path before launch:
+→ A timeout users can live with
+→ One retry, then stop (retry storms make outages worse)
+→ A fallback model you’ve run your eval set on
+→ A plain message when everything fails
+
+An honest “this answer may be limited right now” beats a spinner that never ends.
+
+Save this for your launch checklist.
+
+#GenAI #LLMOps #AIEngineering #AIProductManagement #Reliability

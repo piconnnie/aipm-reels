@@ -1,0 +1,36 @@
+{
+  "id": "aipm-051-plan-the-bad-day",
+  "createdAt": "2027-01-02T06:58:01.486Z",
+  "release": {
+    "tag": "reel-aipm-051-plan-the-bad-day",
+    "video": "aipm-051-plan-the-bad-day.mp4",
+    "cover": "aipm-051-plan-the-bad-day.jpg",
+    "contactSheet": "aipm-051-plan-the-bad-day-contact-sheet.png"
+  },
+  "sha256": {
+    "video": "37851cd83af72a8fa70a2730165e954b0d6ea06d869e6eb21de772754a3fba21",
+    "cover": "7733e9af018da751d5a82da28f1dabf9da504ffe111834db33e40f90ce108808"
+  },
+  "durationSec": 24.33,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 39
+  },
+  "critic": null,
+  "needsAttention": false,
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
